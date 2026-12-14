@@ -1,4 +1,10 @@
 User-agent: *
 Allow: /
+# Les galeries écrivent des chemins de dossiers d'images dans leur code ('/images/xxx/') :
+# Google les prend pour des pages et remonte des 404. On ne bloque que ces URLs de dossiers
+# (qui se terminent par « / »), pas les images elles-mêmes (qui restent indexables).
+Disallow: /images/*/$
+# Points d'accès techniques (formulaire, plans interactifs), pas des pages.
+Disallow: /api/
 
 Sitemap: https://kohsamuiestate.com/sitemap.xml

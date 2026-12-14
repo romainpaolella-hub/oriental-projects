@@ -139,3 +139,9 @@
   from = "/en/:programme/plan-des-lots.html"
   to = "/en/_nouveau-programme/plan-des-lots.html"
   status = 200
+
+# Points d'accès techniques : jamais dans l'index Google.
+[[headers]]
+  for = "/api/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
