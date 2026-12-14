@@ -18,7 +18,7 @@ const STATUSES = ['available', 'reserved', 'sold'];
 function json(statusCode, body) {
   return {
     statusCode,
-    headers: {'Content-Type': 'application/json'},
+    headers: {'Content-Type': 'application/json', 'X-Robots-Tag': 'noindex'},
     body: JSON.stringify(body),
   };
 }

@@ -225,7 +225,7 @@ async function runSelfTest() {
 }
 
 exports.handler = async function (event) {
-  const JSON_HEADERS = { 'Content-Type': 'application/json' };
+  const JSON_HEADERS = { 'Content-Type': 'application/json', 'X-Robots-Tag': 'noindex' };
 
   if (event.httpMethod === 'OPTIONS') {
     return { statusCode: 204, headers: JSON_HEADERS, body: '' };
