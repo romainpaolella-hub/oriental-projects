@@ -70,6 +70,13 @@
   function initHeader(){var h=$('header');if(!h)return;var f=function(){h.classList.toggle('solid',window.scrollY>60||window.innerWidth<=960);document.documentElement.style.setProperty('--hdr',h.offsetHeight+'px')};window.addEventListener('scroll',f,{passive:true});window.addEventListener('resize',f);f();}
   function initMenu(){var b=$('.burger');if(!b)return;b.addEventListener('click',function(){document.documentElement.classList.toggle('mnav-open')});document.querySelectorAll('.mnav a').forEach(function(a){a.addEventListener('click',function(){document.documentElement.classList.remove('mnav-open')})});}
 
+  /* srcset pour les images Sanity (redimensionnées à la volée par le CDN) */
+  function srcsetAttr(u,sizes){
+    if(!u||u.indexOf('cdn.sanity.io')===-1)return '';
+    var b=u.replace(/&w=\d+/,'');
+    return ' srcset="'+[640,960,1400].map(function(w){return b+'&w='+w+' '+w+'w'}).join(', ')+'" sizes="'+sizes+'"';
+  }
+
   /* ---------- Carrousel hero ---------- */
   function renderHero(){
     var box=$('#hero'); if(!box||!window.HERO)return;
@@ -78,7 +85,7 @@
       var dim = s.w ? ' width="'+s.w+'" height="'+s.h+'"' : '';
       var media = s.type==='video'
         ? '<video src="'+s.src+'" poster="'+(s.poster||'')+'"'+dim+' muted playsinline preload="'+(i===0?'auto':'metadata')+'"></video>'
-        : '<img src="'+s.img+'"'+dim+' alt="'+(s.title||'')+'">';
+        : '<img src="'+s.img+'"'+dim+' alt="'+(s.title||'')+'"'+(i===0?' fetchpriority="high"':' decoding="async"')+'>';
       /* slide de marque : fond vidéo nu + wordmark "KOH SAMUI ESTATE" superposé
          en HTML/CSS (masque PNG responsive), on n'ajoute qu'un CTA discret en bas. */
       var overlay = s.brand
@@ -128,7 +135,7 @@
     var box=$('#encarts'); if(!box||!window.PROJECTS)return;
     box.innerHTML=window.PROJECTS.map(function(p){
       return '<a class="encart" href="'+p.href+'">'
-        +'<div class="media"><img src="'+p.img+'"'+(p.w?' width="'+p.w+'" height="'+p.h+'"':'')+' alt="'+p.name+'" loading="lazy" decoding="async"><span class="badge '+p.status+'">'+p.statusLabel+'</span></div>'
+        +'<div class="media"><img src="'+p.img+'"'+srcsetAttr(p.img,'(max-width: 900px) 100vw, 640px')+(p.w?' width="'+p.w+'" height="'+p.h+'"':'')+' alt="'+p.name+'" loading="lazy" decoding="async"><span class="badge '+p.status+'">'+p.statusLabel+'</span></div>'
         +'<div class="body"><div class="zn">'+p.zone+'</div><h2>'+p.name+'</h2>'
         +'<p class="pitch">'+p.pitch+'</p>'
         +'<div class="kfacts">'+p.facts.map(function(f){return '<span>'+f+'</span>'}).join('')+'</div>'
@@ -145,7 +152,7 @@
       var rentLine='';
       if(v.rentMonthly){var gross=(v.rentMonthly*12/v.price*100);rentLine='<small>'+T.rentLine(baht(v.rentMonthly),pct(gross))+'</small>';}
       return '<div class="vcard">'
-        +'<div class="im"><img src="'+v.img+'"'+(v.w?' width="'+v.w+'" height="'+v.h+'"':'')+' alt="'+v.name+'" loading="lazy" decoding="async"><span class="badge dispo">'+v.statusLabel+'</span></div>'
+        +'<div class="im"><img src="'+v.img+'"'+srcsetAttr(v.img,'(max-width: 900px) 100vw, 480px')+(v.w?' width="'+v.w+'" height="'+v.h+'"':'')+' alt="'+v.name+'" loading="lazy" decoding="async"><span class="badge dispo">'+v.statusLabel+'</span></div>'
         +'<div class="bd"><h3>'+v.name+'</h3>'
         + v.specs.map(function(s){return '<div class="li">'+s+'</div>'}).join('')
         +'<div class="ft"><div class="pr">'+baht(v.price)+rentLine+'</div><a class="link-under" href="'+langPrefix+(v.href||'contact.html')+'">'+T.info+'</a></div>'
@@ -166,7 +173,7 @@
     var box=$('#realisations-grid'); if(!box||!window.REALISATIONS_VILLAS)return;
     box.innerHTML=window.REALISATIONS_VILLAS.map(function(v){
       return '<a class="parcel" href="'+v.href+'" style="display:block;color:inherit">'
-        +'<div class="im"><img src="'+v.cover+'"'+(v.w?' width="'+v.w+'" height="'+v.h+'"':'')+' alt="'+v.name+'" loading="lazy" decoding="async"><span class="badge dispo" style="top:14px;left:14px">'+(v.tag||T.delivered)+'</span></div>'
+        +'<div class="im"><img src="'+v.cover+'"'+srcsetAttr(v.cover,'(max-width: 900px) 100vw, 480px')+(v.w?' width="'+v.w+'" height="'+v.h+'"':'')+' alt="'+v.name+'" loading="lazy" decoding="async"><span class="badge dispo" style="top:14px;left:14px">'+(v.tag||T.delivered)+'</span></div>'
         +'<div class="bd"><div class="st">'+v.zone+'</div><h4>'+v.name+'</h4><p>'+v.blurb+'</p>'
         +'<span class="link-under" style="margin-top:14px;font-size:10px">'+T.seePhotos+'</span></div></a>';
     }).join('');

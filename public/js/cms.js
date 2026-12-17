@@ -690,7 +690,7 @@ window.OD_CMS = {
         galBox.innerHTML = doc.images.map(function (im, gi) {
           var cls = gi === 0 ? 'big lead' : ((gi % 7) === 3 ? 'wide' : '');
           var dim = im.w ? ' width="' + im.w + '" height="' + im.h + '"' : '';
-          return '<button class="' + cls + '" onclick="openLb(' + gi + ')"><img src="' + window.OD_img(im.url, 1600) + '"' + dim + ' alt="' + doc.name + '"></button>';
+          return '<button class="' + cls + '" onclick="openLb(' + gi + ')"><img src="' + window.OD_img(im.url, 1600) + '"' + dim + ' alt="' + doc.name + '"' + (gi > 0 ? ' loading="lazy" decoding="async"' : '') + '></button>';
         }).join('');
       }
       window.OD_GALLERY = doc.images.map(function (im) { return window.OD_img(im.url, 1920); });
@@ -808,7 +808,7 @@ window.OD_CMS = {
         galBox.innerHTML = doc.images.map(function (im, gi) {
           var cls = gi === 0 ? 'big lead' : ((gi % 7) === 3 ? 'wide' : '');
           var dim = im.w ? ' width="' + im.w + '" height="' + im.h + '"' : '';
-          return '<button class="' + cls + '" onclick="openLb(' + gi + ')"><img src="' + window.OD_img(im.url, 1600) + '"' + dim + ' alt="' + doc.name + '"></button>';
+          return '<button class="' + cls + '" onclick="openLb(' + gi + ')"><img src="' + window.OD_img(im.url, 1600) + '"' + dim + ' alt="' + doc.name + '"' + (gi > 0 ? ' loading="lazy" decoding="async"' : '') + '></button>';
         }).join('');
       }
       window.OD_GALLERY = doc.images.map(function (im) { return window.OD_img(im.url, 1920); });
