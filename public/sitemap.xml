@@ -550,4 +550,14 @@
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/hidden-jungle/index.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/hidden-jungle/index.html"/>
   </url>
+  <url>
+    <loc>https://kohsamuiestate.com/baan-lyla/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/baan-lyla/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/baan-lyla/index.html"/>
+  </url>
+  <url>
+    <loc>https://kohsamuiestate.com/en/baan-lyla/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/baan-lyla/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/baan-lyla/index.html"/>
+  </url>
 </urlset>

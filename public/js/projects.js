@@ -107,6 +107,17 @@ window.PROJECTS = [
     pitch: "12 villas contemporaines de 2 et 3 chambres, chacune dotée de sa piscine privée, au cœur de Bophut, l'un des quartiers les plus emblématiques de Koh Samui.",
     facts: ['12 villas', '2 typologies', 'dès ฿7,7 M', 'Leasehold'],
     href: 'terra-mare/index.html'
+  },
+  {
+    name: 'Baan Lyla',
+    zone: 'Mae Nam, Koh Samui',
+    img: '/images/baan-lyla/hero.jpg',
+    w: 1424, h: 720,
+    status: 'plan',
+    statusLabel: 'Sur plan',
+    pitch: 'Des villas de plain-pied avec piscine privée et jardin tropical, à Mae Nam, à moins de 2 km de la route principale. Deux configurations de 2 et 3 chambres, en bail foncier de 30 ans.',
+    facts: ['9 villas', '2 et 3 chambres', 'dès ฿7,9 M', 'Leasehold'],
+    href: 'baan-lyla/index.html'
   }
 ];
 
