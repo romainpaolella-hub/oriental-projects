@@ -192,7 +192,8 @@
     box.innerHTML=urls.map(function(u,i){
       var cls = i===0 ? 'big lead' : ((i%7)===3 ? 'wide' : '');
       var d = dims[i], dim = (d && d[0]) ? ' width="'+d[0]+'" height="'+d[1]+'"' : '';
-      return '<button class="'+cls+'" onclick="openLb('+i+')"><img src="'+u+'"'+dim+' alt="'+(C.alt||T.realisation)+' — '+T.photo+' '+(i+1)+'" loading="lazy"></button>';
+      var tu=u.indexOf('images/realisations/')>-1?u.replace(/\/([^\/]+)$/,'/t/$1'):u;
+      return '<button class="'+cls+'" onclick="openLb('+i+')"><img src="'+tu+'" onerror="this.onerror=null;this.src=\''+u+'\'"'+dim+' alt="'+(C.alt||T.realisation)+' — '+T.photo+' '+(i+1)+'" loading="lazy"></button>';
     }).join('');
   }
 
