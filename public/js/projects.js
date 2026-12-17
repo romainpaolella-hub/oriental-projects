@@ -9,8 +9,8 @@
 window.HERO = [
   {
     type: 'image',
-    img: '/images/hidden-jungle/hero.jpg',
-    w: 1503, h: 848,
+    img: '/images/hidden-jungle/villa-ext-2.jpg',
+    w: 1672, h: 941,
     kicker: 'Nouveau projet · Mae Nam',
     title: 'Hidden Jungle',
     sub: '17 villas privées au cœur de la jungle. Dès ฿4,89 M.',
@@ -77,8 +77,8 @@ window.PROJECTS = [
   {
     name: 'Hidden Jungle',
     zone: 'Mae Nam, Koh Samui',
-    img: '/images/hidden-jungle/hero.jpg',
-    w: 1503, h: 848,
+    img: '/images/hidden-jungle/villa-ext-1.jpg',
+    w: 1672, h: 941,
     status: 'plan',
     statusLabel: 'Bientôt',
     pitch: "17 villas privées avec piscine, nichées dans la jungle de Mae Nam, près de la cascade Tan Rua et d'une zipline. Quatre modèles de 2 et 3 chambres, bientôt à découvrir.",
