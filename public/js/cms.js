@@ -244,6 +244,11 @@ window.OD_CMS = {
       el.id = id;
       document.head.appendChild(el);
     }
+    // Le HTML statique porte déjà ces données (visibles sans JavaScript) : on les conserve pour tout champ que Sanity ne renseigne pas (offres, image) et pour url/description (canonical et meta description du HTML).
+    try {
+      var prev = JSON.parse(el.textContent || 'null');
+      if (prev && typeof prev === 'object') Object.keys(prev).forEach(function (k) { if (obj[k] === undefined || obj[k] === '' || ((k === 'url' || k === 'description') && prev[k])) obj[k] = prev[k]; });
+    } catch (e) { /* bloc vide ou non valide : on écrase */ }
     el.textContent = JSON.stringify(obj);
   }
   function breadcrumbList(items) {
@@ -251,7 +256,7 @@ window.OD_CMS = {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: items.map(function (it, i) {
-        return {'@type': 'ListItem', position: i + 1, name: it.name, item: location.origin + it.path};
+        return {'@type': 'ListItem', position: i + 1, name: it.name, item: location.origin + (LANG === 'en' ? it.path : it.path.replace(/\/index\.html$/, '/'))};
       }),
     };
   }
