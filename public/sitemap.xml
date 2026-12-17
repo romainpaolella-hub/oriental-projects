@@ -11,16 +11,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/rental-yield-calculator.html"/>
   </url>
   <url>
-    <loc>https://kohsamuiestate.com/confidentialite.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/confidentialite.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/confidentialite.html"/>
-  </url>
-  <url>
-    <loc>https://kohsamuiestate.com/en/confidentialite.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/confidentialite.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/confidentialite.html"/>
-  </url>
-  <url>
     <loc>https://kohsamuiestate.com/contact.html</loc>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/contact.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/contact.html"/>
@@ -31,13 +21,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/contact.html"/>
   </url>
   <url>
-    <loc>https://kohsamuiestate.com/eden-tropical/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/eden-tropical/index.html"/>
+    <loc>https://kohsamuiestate.com/eden-tropical/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/eden-tropical/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/eden-tropical/index.html"/>
   </url>
   <url>
     <loc>https://kohsamuiestate.com/en/eden-tropical/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/eden-tropical/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/eden-tropical/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/eden-tropical/index.html"/>
   </url>
   <url>
@@ -141,24 +131,24 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/guides/guide-rendement.html"/>
   </url>
   <url>
-    <loc>https://kohsamuiestate.com/guides/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/guides/index.html"/>
+    <loc>https://kohsamuiestate.com/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/guides/index.html"/>
   </url>
   <url>
     <loc>https://kohsamuiestate.com/en/guides/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/guides/index.html"/>
   </url>
   <url>
     <loc>https://kohsamuiestate.com/</loc>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/index.html"/>
   </url>
   <url>
-    <loc>https://kohsamuiestate.com/en/</loc>
+    <loc>https://kohsamuiestate.com/en/index.html</loc>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/index.html"/>
   </url>
   <url>
     <loc>https://kohsamuiestate.com/realisations/stella-del-mare.html</loc>
@@ -201,13 +191,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/realisations/villa-aurora.html"/>
   </url>
   <url>
-    <loc>https://kohsamuiestate.com/sea-view/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/sea-view/index.html"/>
+    <loc>https://kohsamuiestate.com/sea-view/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/sea-view/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/sea-view/index.html"/>
   </url>
   <url>
     <loc>https://kohsamuiestate.com/en/sea-view/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/sea-view/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/sea-view/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/sea-view/index.html"/>
   </url>
   <url>
@@ -291,13 +281,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/sea-view/villas.html"/>
   </url>
   <url>
-    <loc>https://kohsamuiestate.com/terra-mare/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/terra-mare/index.html"/>
+    <loc>https://kohsamuiestate.com/terra-mare/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/terra-mare/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/terra-mare/index.html"/>
   </url>
   <url>
     <loc>https://kohsamuiestate.com/en/terra-mare/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/terra-mare/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/terra-mare/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/terra-mare/index.html"/>
   </url>
   <url>
@@ -361,13 +351,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/terra-mare/villas.html"/>
   </url>
   <url>
-    <loc>https://kohsamuiestate.com/palm-sea-view/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/palm-sea-view/index.html"/>
+    <loc>https://kohsamuiestate.com/palm-sea-view/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/palm-sea-view/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/palm-sea-view/index.html"/>
   </url>
   <url>
     <loc>https://kohsamuiestate.com/en/palm-sea-view/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/palm-sea-view/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/palm-sea-view/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/palm-sea-view/index.html"/>
   </url>
   <url>
@@ -431,13 +421,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/palm-sea-view/investissement.html"/>
   </url>
   <url>
-    <loc>https://kohsamuiestate.com/luxury-dream-house-sea-view/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/luxury-dream-house-sea-view/index.html"/>
+    <loc>https://kohsamuiestate.com/luxury-dream-house-sea-view/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/luxury-dream-house-sea-view/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/luxury-dream-house-sea-view/index.html"/>
   </url>
   <url>
     <loc>https://kohsamuiestate.com/en/luxury-dream-house-sea-view/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/luxury-dream-house-sea-view/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/luxury-dream-house-sea-view/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/luxury-dream-house-sea-view/index.html"/>
   </url>
   <url>
@@ -481,13 +471,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/luxury-dream-house-sea-view/investissement.html"/>
   </url>
   <url>
-    <loc>https://kohsamuiestate.com/villas-a-vendre/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/villas-a-vendre/index.html"/>
+    <loc>https://kohsamuiestate.com/villas-a-vendre/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/villas-a-vendre/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/villas-a-vendre/index.html"/>
   </url>
   <url>
     <loc>https://kohsamuiestate.com/en/villas-a-vendre/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/villas-a-vendre/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/villas-a-vendre/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/villas-a-vendre/index.html"/>
   </url>
   <url>
@@ -541,23 +531,23 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/villas-a-vendre/villa-aurora.html"/>
   </url>
   <url>
-    <loc>https://kohsamuiestate.com/hidden-jungle/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/hidden-jungle/index.html"/>
+    <loc>https://kohsamuiestate.com/hidden-jungle/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/hidden-jungle/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/hidden-jungle/index.html"/>
   </url>
   <url>
     <loc>https://kohsamuiestate.com/en/hidden-jungle/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/hidden-jungle/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/hidden-jungle/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/hidden-jungle/index.html"/>
   </url>
   <url>
-    <loc>https://kohsamuiestate.com/baan-lyla/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/baan-lyla/index.html"/>
+    <loc>https://kohsamuiestate.com/baan-lyla/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/baan-lyla/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/baan-lyla/index.html"/>
   </url>
   <url>
     <loc>https://kohsamuiestate.com/en/baan-lyla/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/baan-lyla/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://kohsamuiestate.com/baan-lyla/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kohsamuiestate.com/en/baan-lyla/index.html"/>
   </url>
   <url>

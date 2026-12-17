@@ -9,6 +9,9 @@ window.OD_CMS = {
 
 (function () {
   var C = window.OD_CMS;
+  // Page modèle (_template.html) = noindex dans le HTML d'origine. Seules ces pages prennent titre, description, Open Graph et canonical depuis Sanity ;
+  // une page statique garde les siens (titre optimisé SEO, canonical aligné sur hreflang et sitemap).
+  var WAS_NOINDEX = (function () { var m = document.querySelector('meta[name="robots"]'); return !!(m && /noindex/i.test(m.getAttribute('content') || '')); })();
 
   // ---- URL d'image Sanity avec redimensionnement / WebP automatiques ----
   window.OD_img = function (url, w) {
@@ -630,18 +633,18 @@ window.OD_CMS = {
 
     // méta de la page : titre d'onglet, description, canonical, Open Graph
     if (doc.name) {
-      document.title = doc.name + ' — Koh Samui Estate';
+      if (WAS_NOINDEX) document.title = doc.name + ' — Koh Samui Estate';
       var metaDesc = pick(doc.pageHeroSub) || pick(doc.pagePresBody);
       var descEl = document.querySelector('meta[name="description"]');
-      if (descEl && metaDesc) descEl.setAttribute('content', metaDesc);
+      if (WAS_NOINDEX && descEl && metaDesc) descEl.setAttribute('content', metaDesc);
       var ogTitle = document.querySelector('meta[property="og:title"]');
-      if (ogTitle) ogTitle.setAttribute('content', doc.name + ' — Koh Samui Estate');
+      if (WAS_NOINDEX && ogTitle) ogTitle.setAttribute('content', doc.name + ' — Koh Samui Estate');
       var ogDesc = document.querySelector('meta[property="og:description"]');
-      if (ogDesc && metaDesc) ogDesc.setAttribute('content', metaDesc);
+      if (WAS_NOINDEX && ogDesc && metaDesc) ogDesc.setAttribute('content', metaDesc);
       var ogUrl = document.querySelector('meta[property="og:url"]');
-      if (ogUrl) ogUrl.setAttribute('content', location.origin + location.pathname);
+      if (WAS_NOINDEX && ogUrl) ogUrl.setAttribute('content', location.origin + location.pathname);
       var canon = document.querySelector('link[rel="canonical"]');
-      if (canon) canon.setAttribute('href', location.origin + location.pathname);
+      if (WAS_NOINDEX && canon) canon.setAttribute('href', location.origin + location.pathname);
 
       injectJsonLd('od-schema-listing', {
         '@context': 'https://schema.org',
@@ -743,18 +746,18 @@ window.OD_CMS = {
     setText(q('type.name'), doc.name);
 
     if (doc.name) {
-      document.title = doc.name + ' — Koh Samui Estate';
+      if (WAS_NOINDEX) document.title = doc.name + ' — Koh Samui Estate';
       var metaDesc = pick(doc.pageHeroSub) || pick(doc.pagePresBody);
       var descEl = document.querySelector('meta[name="description"]');
-      if (descEl && metaDesc) descEl.setAttribute('content', metaDesc);
+      if (WAS_NOINDEX && descEl && metaDesc) descEl.setAttribute('content', metaDesc);
       var ogTitle = document.querySelector('meta[property="og:title"]');
-      if (ogTitle) ogTitle.setAttribute('content', doc.name + ' — Koh Samui Estate');
+      if (WAS_NOINDEX && ogTitle) ogTitle.setAttribute('content', doc.name + ' — Koh Samui Estate');
       var ogDesc = document.querySelector('meta[property="og:description"]');
-      if (ogDesc && metaDesc) ogDesc.setAttribute('content', metaDesc);
+      if (WAS_NOINDEX && ogDesc && metaDesc) ogDesc.setAttribute('content', metaDesc);
       var ogUrl = document.querySelector('meta[property="og:url"]');
-      if (ogUrl) ogUrl.setAttribute('content', location.origin + location.pathname);
+      if (WAS_NOINDEX && ogUrl) ogUrl.setAttribute('content', location.origin + location.pathname);
       var canon = document.querySelector('link[rel="canonical"]');
-      if (canon) canon.setAttribute('href', location.origin + location.pathname);
+      if (WAS_NOINDEX && canon) canon.setAttribute('href', location.origin + location.pathname);
 
       var proj = null;
       for (var pj = 0; pj < (window.PROJECTS || []).length; pj++)

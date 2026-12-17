@@ -91,8 +91,8 @@
         : (s.badge?'<span class="macaron"><i></i>'+s.badge+'</span>':'')+'<div class="k">'+s.kicker+'</div><h2>'+s.title+'</h2><div class="s">'+s.sub+'</div><a class="btn" href="'+s.href+'">'+s.cta+' →</a>';
       return '<div class="hslide'+(i===0?' on':'')+(s.brand?' hslide-v-brand':'')+'" data-i="'+i+'">'+media+overlay+'<div class="hslide-in'+(s.brand?' hslide-brand':'')+'">'+inner+'</div></div>';
     }).join('')
-    + '<button class="hero-arrow hero-prev" aria-label="Précédent">‹</button><button class="hero-arrow hero-next" aria-label="Suivant">›</button>'
-    + '<div class="hero-dots">'+H.map(function(s,i){return '<button type="button" data-i="'+i+'"'+(i===0?' class="on"':'')+' aria-label="Afficher la vue '+(i+1)+' sur '+H.length+'"></button>'}).join('')+'</div>';
+    + '<button class="hero-arrow hero-prev" aria-label="'+(LANG==='en'?'Previous':'Précédent')+'">‹</button><button class="hero-arrow hero-next" aria-label="'+(LANG==='en'?'Next':'Suivant')+'">›</button>'
+    + '<div class="hero-dots">'+H.map(function(s,i){return '<button type="button" data-i="'+i+'"'+(i===0?' class="on"':'')+' aria-label="'+(LANG==='en'?'Show slide '+(i+1)+' of '+H.length:'Afficher la vue '+(i+1)+' sur '+H.length)+'"></button>'}).join('')+'</div>';
     var slides=box.querySelectorAll('.hslide'), dots=box.querySelectorAll('.hero-dots button');
 
     function play(i){

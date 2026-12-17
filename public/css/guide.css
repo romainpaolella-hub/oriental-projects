@@ -10,6 +10,8 @@ header{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:c
 .brand{font-size:12px;letter-spacing:.42em;font-weight:500}
 .htools{display:flex;align-items:center;gap:18px;font-size:11px;letter-spacing:.18em;text-transform:uppercase}
 .htools a{color:var(--ink-soft)}
+.lang a{color:var(--ink-soft);letter-spacing:.18em;padding:0 3px;text-decoration:none}
+.lang a.on{color:var(--celadon);font-weight:500}
 .lang button{background:none;border:0;font:inherit;letter-spacing:.18em;cursor:pointer;color:var(--ink-soft);padding:0 3px}
 .lang button.on{color:var(--celadon);font-weight:500}
 .hero{position:relative;height:52vh;min-height:360px;display:flex;align-items:flex-end;overflow:hidden}
