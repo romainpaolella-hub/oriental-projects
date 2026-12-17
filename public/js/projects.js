@@ -59,6 +59,16 @@ window.HERO = [
     sub: "12 villas contemporaines avec piscine privée, au cœur de l'île.",
     href: 'terra-mare/index.html',
     cta: 'Découvrir le programme'
+  },
+  {
+    type: 'image',
+    img: '/images/baan-lyla/ext-dusk-2.jpg',
+    w: 1480, h: 720,
+    kicker: 'Programme neuf · Mae Nam',
+    title: 'Baan Lyla',
+    sub: '9 villas avec piscine et jardin tropical. Dès ฿7,9 M.',
+    href: 'baan-lyla/index.html',
+    cta: 'Découvrir le programme'
   }
 ];
 
