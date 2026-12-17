@@ -62,8 +62,8 @@ window.HERO = [
   },
   {
     type: 'image',
-    img: '/images/baan-lyla/ext-dusk-2.jpg',
-    w: 1480, h: 720,
+    img: '/images/baan-lyla/ext-day-2.jpg',
+    w: 1456, h: 736,
     kicker: 'Programme neuf · Mae Nam',
     title: 'Baan Lyla',
     sub: '9 villas avec piscine et jardin tropical. Dès ฿7,9 M.',
