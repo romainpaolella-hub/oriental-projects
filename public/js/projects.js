@@ -62,8 +62,8 @@ window.HERO = [
   },
   {
     type: 'image',
-    img: '/images/baan-lyla/ext-day-2.jpg',
-    w: 1456, h: 736,
+    img: '/images/baan-lyla/villa-ext-4.jpg',
+    w: 1600, h: 777,
     kicker: 'Programme neuf · Mae Nam',
     title: 'Baan Lyla',
     sub: '9 villas avec piscine et jardin tropical. Dès ฿7,9 M.',
@@ -121,8 +121,8 @@ window.PROJECTS = [
   {
     name: 'Baan Lyla',
     zone: 'Mae Nam, Koh Samui',
-    img: '/images/baan-lyla/hero.jpg',
-    w: 1424, h: 720,
+    img: '/images/baan-lyla/villa-ext-3.jpg',
+    w: 1600, h: 777,
     status: 'plan',
     statusLabel: 'Sur plan',
     pitch: 'Des villas de plain-pied avec piscine privée et jardin tropical, à Mae Nam, à moins de 2 km de la route principale. Deux configurations de 2 et 3 chambres, en bail foncier de 30 ans.',
