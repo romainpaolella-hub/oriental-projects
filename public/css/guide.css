@@ -58,3 +58,5 @@ footer b{font-family:'Cormorant Garamond';color:#fff;font-weight:600;letter-spac
 }
 
 .gmeta{font-size:12px;letter-spacing:.06em;color:var(--ink-soft);margin:0 0 18px}
+
+.sources ul{margin:8px 0 0;padding-left:18px}.sources li{margin:5px 0;line-height:1.5}.sources .sources-more{margin:10px 0 0}
