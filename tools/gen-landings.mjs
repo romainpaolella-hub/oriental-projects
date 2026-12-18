@@ -616,10 +616,13 @@ ${footer}
 
 /* ------------------------------------------------------------------ vignettes */
 async function makeImages() {
-  const require = createRequire(process.env.SHARP_FROM || import.meta.url);
-  const sharp = require('sharp');
   const out = path.join(PUB, 'images', 'selection');
   fs.mkdirSync(out, { recursive: true });
+  let sharpLib = null;
+  const sharp = (...args) => {
+    if (!sharpLib) { sharpLib = createRequire(process.env.SHARP_FROM || import.meta.url)('sharp'); }
+    return sharpLib(...args);
+  }; // sharp n'est chargé que si une vignette manque (npm i sharp)
   for (const [id, c] of Object.entries(CATALOG)) {
     const f = path.join(out, `${id}.jpg`);
     if (!fs.existsSync(f)) await sharp(fs.readFileSync(path.join(PUB, 'images', c.img))).rotate().resize(720, 900, { fit: 'cover', position: 'attention' }).jpeg({ quality: 78, mozjpeg: true }).toFile(f);
