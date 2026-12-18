@@ -1,0 +1,12 @@
+/* Pages d'atterrissage « acheter une villa à Koh Samui » (généré par tools/gen-landings.mjs) */
+.lcards{grid-template-columns:repeat(auto-fit,minmax(250px,300px))}
+.parcel{display:block;color:inherit}
+.parcel h3{font-family:'Cormorant Garamond';font-size:23px;font-weight:600;margin:6px 0 8px}
+.parcel .lp{margin-top:12px;font-size:15px;font-weight:500;color:var(--ink)}
+.parcel .lf{list-style:none;padding:0;margin:10px 0 0;font-size:13px;color:var(--ink-soft)}
+.parcel .lf li{padding:6px 0;border-top:1px solid var(--line)}
+.sec-head p+p{margin-top:14px}
+.rtable small{color:var(--ink-soft);font-size:13px}
+.rtable a{color:inherit;border-bottom:1px solid var(--celadon)}
+.lupd{max-width:820px;margin:18px auto 0;font-size:13px;color:var(--ink-soft)}
+@media(max-width:560px){.lcards{grid-template-columns:1fr}}

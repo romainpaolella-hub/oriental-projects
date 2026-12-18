@@ -42,3 +42,13 @@
 - Prices and availability change: always refer to the page of the programme or villa for current figures.
 - Rental yields shown on the site are indicative estimates, not guaranteed income. Legal guides are general information, not legal advice.
 - Sitemap: https://kohsamuiestate.com/sitemap.xml
+
+<!-- landings:start -->
+## Buying guides by area and budget
+
+- [Buy a villa in Koh Samui: by area and budget](https://kohsamuiestate.com/en/buy-villa-koh-samui/index.html): all twelve properties in one place, with prices and status.
+- [Villas for sale in Bophut](https://kohsamuiestate.com/en/buy-villa-koh-samui/bophut.html): Terra Mare, Palm Sea View, Luxury Dream House Sea View, Ocean 180.
+- [Villas for sale in Maenam](https://kohsamuiestate.com/en/buy-villa-koh-samui/maenam.html): Baan Lyla, Villa Sea View, Villa Lilouana, Hidden Jungle (coming soon).
+- [Koh Samui villas under 10 million baht](https://kohsamuiestate.com/en/buy-villa-koh-samui/budget-under-10-million.html): from THB 3.6 M, seven properties.
+- [Koh Samui villas over 10 million baht](https://kohsamuiestate.com/en/buy-villa-koh-samui/budget-over-10-million.html): from THB 11.9 M to THB 129 M, five properties.
+<!-- landings:end -->
