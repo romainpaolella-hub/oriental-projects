@@ -33,7 +33,7 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 const H = (fr, en) => ({ fr, en });
 const CATALOG = {
   'terra-mare': {
-    name: 'Terra Mare', zone: 'bophut', kind: 'plan', price: 7700000,
+    name: 'Terra Mare', zone: 'bophut', kind: 'plan', price: 7700000, lots: true,
     zoneLabel: H('Bophut', 'Bophut'), badge: H('Sur plan', 'Off-plan'),
     type: H('12 villas de 2 et 3 chambres', '12 villas, 2 and 3 bedrooms'),
     surface: H('102 m² (2 ch.) · 130 m² (3 ch.) intérieurs', '102 sqm (2-bed) · 130 sqm (3-bed) interior'),
@@ -44,7 +44,7 @@ const CATALOG = {
     alt: H('Terra Mare : villa avec piscine privée à Bophut, Koh Samui', 'Terra Mare: villa with private pool in Bophut, Koh Samui'),
   },
   'baan-lyla': {
-    name: 'Baan Lyla', zone: 'maenam', kind: 'plan', price: 7900000,
+    name: 'Baan Lyla', zone: 'maenam', kind: 'plan', price: 7900000, lots: true,
     zoneLabel: H('Maenam', 'Maenam'), badge: H('Sur plan', 'Off-plan'),
     type: H('9 villas de plain-pied, 2 et 3 chambres', '9 single-storey villas, 2 and 3 bedrooms'),
     surface: H('≈ 120 m² (2 ch.) · ≈ 135 m² (3 ch.) intérieurs', '≈ 120 sqm (2-bed) · ≈ 135 sqm (3-bed) interior'),
@@ -66,7 +66,7 @@ const CATALOG = {
     alt: H('Hidden Jungle : villa avec piscine dans la jungle de Mae Nam', 'Hidden Jungle: pool villa in the Mae Nam jungle'),
   },
   'sea-view': {
-    name: 'Villa Sea View', zone: 'maenam', kind: 'plan', price: 8900000,
+    name: 'Villa Sea View', zone: 'maenam', kind: 'plan', price: 8900000, lots: true,
     zoneLabel: H('Maenam (Ban Tai)', 'Maenam (Ban Tai)'), badge: H('Sur plan', 'Off-plan'),
     type: H('4 villas de 3 chambres', '4 villas, 3 bedrooms'),
     surface: H('309 à 332 m² bâtis · terrain de 494 à 667 m²', '309 to 332 sqm built · plots of 494 to 667 sqm'),
@@ -121,7 +121,7 @@ const CATALOG = {
     alt: H('Luxury Dream House Sea View : résidence avec piscine à Bo Phut', 'Luxury Dream House Sea View: residence with pool in Bo Phut'),
   },
   'eden-tropical': {
-    name: 'Eden Tropical', zone: 'lipanoi', kind: 'build', price: 3600000,
+    name: 'Eden Tropical', zone: 'lipanoi', kind: 'build', price: 3600000, lots: true,
     zoneLabel: H('Lipa Noi', 'Lipa Noi'), badge: H('Construction en cours', 'Under construction'),
     type: H('13 villas d’une et deux chambres', '13 one- and two-bedroom villas'),
     surface: H('43 m² (1 ch.) · 63 m² (2 ch.) intérieurs', '43 sqm (1-bed) · 63 sqm (2-bed) interior'),
@@ -514,7 +514,7 @@ function renderCards(ids, l) {
     const cls = STATUS_CLASS[c.kind];
     return `<a class="parcel" href="${c.href[l]}"><div class="im"><img src="${cardImg(id)}" width="720" height="900" alt="${esc(c.alt[l])}" loading="lazy" decoding="async"><span class="badge ${cls}">${esc(c.badge[l])}</span></div>`
       + `<div class="bd"><div class="st">${esc(c.zoneLabel[l])}</div><h3>${esc(c.name)}</h3><p>${esc(c.blurb[l])}</p>`
-      + `<div class="lp">${esc(c.priceText[l])}</div><ul class="lf">${c.facts[l].map((f) => `<li>${esc(f)}</li>`).join('')}</ul>`
+      + `<div class="lp">${esc(c.priceText[l])}</div>${c.lots ? `<div class="lavail" data-prog="${id}"></div>` : ''}<ul class="lf">${c.facts[l].map((f) => `<li>${esc(f)}</li>`).join('')}</ul>`
       + `<span class="link-under" style="margin-top:14px;font-size:10px">${esc(T[l].cardCta)}</span></div></a>`;
   }).join('');
 }
@@ -608,7 +608,7 @@ ${footer}
 
 <script src="/js/cms.js?v=20261218"></script>
 <script src="/js/site.js?v=20261220"></script>
-</body>
+${pid !== 'hub' && ids.some((id) => CATALOG[id].lots) ? `<script src="/js/landing-avail.js?v=20261218" defer></script>\n` : ''}</body>
 </html>
 `;
   return head;
@@ -697,6 +697,11 @@ fs.writeFileSync(path.join(PUB, 'css', 'landing.css'), `/* Pages d'atterrissage 
 .parcel .lf{list-style:none;padding:0;margin:10px 0 0;font-size:13px;color:var(--ink-soft)}
 .parcel .lf li{padding:6px 0;border-top:1px solid var(--line)}
 .sec-head p+p{margin-top:14px}
+.lavail{min-height:22px;margin-top:8px;font-size:12px;letter-spacing:.02em;color:var(--ink-soft)}
+.lavail.ok::before,.lavail.last::before,.lavail.out::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:8px;vertical-align:1px;background:var(--celadon)}
+.lavail.last{color:var(--ink);font-weight:500}
+.lavail.last::before{background:#c9a063}
+.lavail.out::before{background:#b9b2a6}
 .rtable small{color:var(--ink-soft);font-size:13px}
 .rtable a{color:inherit;border-bottom:1px solid var(--celadon)}
 .lupd{max-width:820px;margin:18px auto 0;font-size:13px;color:var(--ink-soft)}
