@@ -81,11 +81,11 @@
   function renderHero(){
     var box=$('#hero'); if(!box||!window.HERO)return;
     var H=window.HERO, cur=0, timer=null;
-    box.innerHTML=H.map(function(s,i){
+    var html=H.map(function(s,i){
       var dim = s.w ? ' width="'+s.w+'" height="'+s.h+'"' : '';
       var media = s.type==='video'
-        ? '<video src="'+s.src+'" poster="'+(s.poster||'')+'"'+dim+' muted playsinline preload="'+(i===0?'auto':'metadata')+'"></video>'
-        : '<img src="'+s.img+'"'+dim+' alt="'+(s.title||'')+'"'+(i===0?' fetchpriority="high"':' decoding="async"')+'>';
+        ? (i===0 ? '<video src="'+s.src+'" poster="'+(s.poster||'')+'"'+dim+' muted playsinline preload="auto"></video>' : '<video data-src="'+s.src+'" data-poster="'+(s.poster||'')+'"'+dim+' muted playsinline preload="metadata"></video>')
+        : (i===0 ? '<img src="'+s.img+'"'+dim+' alt="'+(s.title||'')+'" fetchpriority="high">' : '<img data-src="'+s.img+'"'+dim+' alt="'+(s.title||'')+'" decoding="async">');
       /* slide de marque : fond vidéo nu + wordmark "KOH SAMUI ESTATE" superposé
          en HTML/CSS (masque PNG responsive), on n'ajoute qu'un CTA discret en bas. */
       var overlay = s.brand
@@ -100,6 +100,18 @@
     }).join('')
     + '<button class="hero-arrow hero-prev" aria-label="'+(LANG==='en'?'Previous':'Précédent')+'">‹</button><button class="hero-arrow hero-next" aria-label="'+(LANG==='en'?'Next':'Suivant')+'">›</button>'
     + '<div class="hero-dots">'+H.map(function(s,i){return '<button type="button" data-i="'+i+'"'+(i===0?' class="on"':'')+' aria-label="'+(LANG==='en'?'Show slide '+(i+1)+' of '+H.length:'Afficher la vue '+(i+1)+' sur '+H.length)+'"></button>'}).join('')+'</div>';
+    /* 1re vue déjà écrite dans la page (affichage immédiat, sans attendre Sanity) :
+       on la conserve telle quelle si elle est identique à celle du CMS, sinon on remplace tout. */
+    var keep=box.querySelector('.hslide[data-static]'), tmp=document.createElement('div');
+    tmp.innerHTML=html;
+    var fresh=tmp.querySelector('.hslide');
+    if(keep&&fresh&&keep.innerHTML===fresh.innerHTML){ keep.removeAttribute('data-static'); tmp.replaceChild(keep,fresh); box.innerHTML=''; while(tmp.firstChild)box.appendChild(tmp.firstChild); }
+    else { box.innerHTML=html; }
+    /* vues 2+ : photos/vidéos chargées seulement une fois la page affichée (ou au 1er changement de vue) */
+    var woke=false;
+    function wake(){ if(woke)return; woke=true;
+      box.querySelectorAll('[data-src]').forEach(function(el){ el.src=el.getAttribute('data-src'); el.removeAttribute('data-src'); var p=el.getAttribute('data-poster'); if(p){el.poster=p; el.removeAttribute('data-poster');} }); }
+    if(document.readyState==='complete') setTimeout(wake,1200); else window.addEventListener('load',function(){setTimeout(wake,1200)});
     var slides=box.querySelectorAll('.hslide'), dots=box.querySelectorAll('.hero-dots button');
 
     function play(i){
@@ -118,7 +130,7 @@
         else { timer=setTimeout(next, 13000); v.addEventListener('loadedmetadata', arm, {once:true}); }
       } else { timer=setTimeout(next, 6500); }
     }
-    function go(i){cur=(i+H.length)%H.length;
+    function go(i){wake();cur=(i+H.length)%H.length;
       slides.forEach(function(sl,k){sl.classList.toggle('on',k===cur)});
       dots.forEach(function(d,k){d.classList.toggle('on',k===cur)});
       play(cur);
