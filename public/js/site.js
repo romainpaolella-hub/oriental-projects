@@ -27,7 +27,6 @@
         mailNoteBtn:'Rien dans votre boîte de réception ? Regardez vos courriers indésirables (spam), ou utilisez le bouton ci-dessus.',
         preDl:'À l’envoi, la brochure se télécharge directement (vérifiez vos téléchargements) et vous est aussi envoyée par e-mail à l’adresse indiquée. Pensez à regarder vos courriers indésirables.',
         preNoDl:'Notre équipe vous envoie la brochure par e-mail à l’adresse indiquée. Pensez à regarder vos courriers indésirables.',
-        thanksSoon:'Merci ! Votre demande est bien enregistrée. Nous vous enverrons la brochure Hidden Jungle dès sa publication et nous vous rappellerons au lancement du programme.',
         rappelMsg:'Je souhaite recevoir la brochure Hidden Jungle et être rappelé(e) au lancement du programme.',
         errInput:'Vérifiez votre nom et votre adresse e-mail, puis réessayez.',
         errSend:function(hasDl){return "L'envoi n'a peut-être pas abouti"+(hasDl?', mais votre brochure se télécharge ci-dessous':'')+". En cas de doute, écrivez-nous sur WhatsApp au +66 655 767 871."},
@@ -52,7 +51,6 @@
         mailNoteBtn:'Nothing in your inbox? Check your spam or junk folder, or use the button above.',
         preDl:'When you send the form, the brochure downloads straight away (check your downloads) and is also emailed to the address you give. Please check your spam folder too.',
         preNoDl:'Our team emails you the brochure at the address you give. Please check your spam folder too.',
-        thanksSoon:'Thank you! Your request has been recorded. We will send you the Hidden Jungle brochure as soon as it is published and call you back when the programme launches.',
         rappelMsg:'I would like to receive the Hidden Jungle brochure and be called back when the programme launches.',
         errInput:'Please check your name and email address, then try again.',
         errSend:function(hasDl){return "Your request may not have gone through"+(hasDl?', but your brochure is downloading below':'')+'. If in doubt, message us on WhatsApp at +66 655 767 871.'},
@@ -334,7 +332,8 @@
     'tropical-golf-villa-2':'brochures/tropical-golf-villa-2-%L%.pdf',
     'villa-lilouana':'brochures/villa-lilouana-en.pdf',
     'ocean-180':'brochures/ocean-180-en.pdf',
-    'baan-lyla':'brochures/baan-lyla-%L%.pdf'
+    'baan-lyla':'brochures/baan-lyla-%L%.pdf',
+    'hidden-jungle':'brochures/hidden-jungle-%L%.pdf'
   };
   // Document Sanity (programme ou villa clé en main) qui porte les champs brochureFr/brochureEn
   // pour la valeur "programme" du formulaire de contact — même correspondance pour l'URL et
@@ -421,7 +420,7 @@
     function updatePreNote(){
       var pre=$('#brochure-prenote'); if(!pre||!progSel) return;
       var bl2=form.querySelector('select[name=brochure_langue]');
-      pre.textContent = (progSel.value!=='hidden-jungle' && brochureUrl(progSel.value, bl2?bl2.value:'fr')) ? T.preDl : T.preNoDl;
+      pre.textContent = brochureUrl(progSel.value, bl2?bl2.value:'fr') ? T.preDl : T.preNoDl;
     }
     if(progSel) progSel.addEventListener('change', function(){ updateBrochureLangOptions(); updatePreNote(); });
     var bl3=form.querySelector('select[name=brochure_langue]'); if(bl3) bl3.addEventListener('change', updatePreNote);
@@ -471,7 +470,7 @@
           if(tMail){ tMail.textContent=T.mailNoteBtn; tMail.hidden=!acked; }
           triggerDownload(url);
         } else {
-          if(tText) tText.textContent=(data.programme==='hidden-jungle')?T.thanksSoon:(acked?T.thanksNoDlMail:T.thanksNoDl);
+          if(tText) tText.textContent=(acked?T.thanksNoDlMail:T.thanksNoDl);
           if(dl) dl.hidden=true;
           if(tMail){ tMail.textContent=T.mailNote; tMail.hidden=!acked; }
         }

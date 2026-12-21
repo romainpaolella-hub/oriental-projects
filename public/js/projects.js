@@ -15,7 +15,7 @@ window.HERO = [
     title: 'Hidden Jungle',
     sub: '17 villas privées au cœur de la jungle. Dès ฿4,89 M.',
     href: 'hidden-jungle/index.html',
-    cta: 'Être informé du lancement'
+    cta: 'Découvrir le programme'
   },
   {
     brand: true,
@@ -80,8 +80,8 @@ window.PROJECTS = [
     img: '/images/hidden-jungle/villa-ext-1.jpg',
     w: 1672, h: 941,
     status: 'plan',
-    statusLabel: 'Bientôt',
-    pitch: "17 villas privées avec piscine, nichées dans la jungle de Mae Nam, près de la cascade Tan Rua et d'une zipline. Quatre modèles de 2 et 3 chambres, bientôt à découvrir.",
+    statusLabel: 'Sur plan',
+    pitch: "17 villas privées avec piscine, au cœur de la nature tropicale de Mae Nam, près de la cascade Tan Rua et d'une zipline. Quatre modèles de 2 et 3 chambres, dès ฿4 890 000.",
     facts: ['17 villas', '85 à 129 m²', 'Piscine privée', 'dès ฿4,89 M'],
     href: 'hidden-jungle/index.html'
   },
