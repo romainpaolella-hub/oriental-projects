@@ -1,0 +1,1355 @@
+[
+ {
+  "_createdAt": "2026-09-07T04:17:41Z",
+  "_id": "hero-3",
+  "_rev": "9O0GZAQj3Ty41qVInGCGTf",
+  "_type": "heroSlide",
+  "_updatedAt": "2026-09-17T15:53:29Z",
+  "brand": false,
+  "cta": {
+   "_type": "localeString",
+   "en": "Explore the programme",
+   "fr": "Découvrir le programme"
+  },
+  "kicker": {
+   "_type": "localeString",
+   "en": "New off-plan · Bophut",
+   "fr": "Programme neuf · Bophut"
+  },
+  "kind": "video",
+  "linkHref": "terra-mare/index.html",
+  "order": 40,
+  "poster": {
+   "_type": "image",
+   "asset": {
+    "_ref": "image-1324bab143fe574c7c4bdac281e49437a970dc3a-1344x768-jpg",
+    "_type": "reference"
+   }
+  },
+  "sub": {
+   "_type": "localeString",
+   "en": "12 contemporary villas with a private pool, in the heart of the island.",
+   "fr": "12 villas contemporaines avec piscine privée, au cœur de l'île."
+  },
+  "title": "Terra Mare",
+  "video": {
+   "_type": "file",
+   "asset": {
+    "_ref": "file-e5dc506f5d852f8a6a75daa37d11e08f693c7330-mp4",
+    "_type": "reference"
+   }
+  }
+ },
+ {
+  "_createdAt": "2026-09-21T03:03:09Z",
+  "_id": "lotplan-terra-mare",
+  "_rev": "IN488maAIdMiYLZiYs1P6f",
+  "_type": "lotPlan",
+  "_updatedAt": "2026-10-26T02:02:04Z",
+  "lots": [
+   {
+    "_key": "1",
+    "_type": "lotStatus",
+    "box": [
+     2.18,
+     13.24,
+     26.56,
+     17.31
+    ],
+    "lotId": "1",
+    "price": "",
+    "status": "reserved"
+   },
+   {
+    "_key": "2",
+    "_type": "lotStatus",
+    "box": [
+     1.93,
+     30.96,
+     23.22,
+     22.24
+    ],
+    "lotId": "2",
+    "price": "",
+    "status": "available"
+   },
+   {
+    "_key": "3",
+    "_type": "lotStatus",
+    "box": [
+     0.51,
+     53.2,
+     28.74,
+     20.86
+    ],
+    "lotId": "3",
+    "price": "",
+    "status": "available"
+   },
+   {
+    "_key": "4",
+    "_type": "lotStatus",
+    "box": [
+     1.29,
+     74.06,
+     28,
+     19
+    ],
+    "lotId": "4",
+    "price": "",
+    "status": "sold"
+   },
+   {
+    "_key": "5",
+    "_type": "lotStatus",
+    "box": [
+     28.59,
+     10.03,
+     21.58,
+     19.97
+    ],
+    "lotId": "5",
+    "price": "",
+    "status": "available"
+   },
+   {
+    "_key": "6",
+    "_type": "lotStatus",
+    "box": [
+     30,
+     30.1,
+     23,
+     17.76
+    ],
+    "lotId": "6",
+    "price": "",
+    "status": "available"
+   },
+   {
+    "_key": "7",
+    "_type": "lotStatus",
+    "box": [
+     33.34,
+     48.69,
+     22.23,
+     17.31
+    ],
+    "lotId": "7",
+    "price": "",
+    "status": "sold"
+   },
+   {
+    "_key": "8",
+    "_type": "lotStatus",
+    "box": [
+     36.17,
+     68.7,
+     23,
+     17
+    ],
+    "lotId": "8",
+    "price": "",
+    "status": "sold"
+   },
+   {
+    "_key": "9",
+    "_type": "lotStatus",
+    "box": [
+     50.03,
+     10.76,
+     32,
+     18
+    ],
+    "lotId": "9",
+    "price": "",
+    "status": "sold"
+   },
+   {
+    "_key": "10",
+    "_type": "lotStatus",
+    "box": [
+     59.41,
+     31.24,
+     26.09,
+     17.76
+    ],
+    "lotId": "10",
+    "price": "",
+    "status": "available"
+   },
+   {
+    "_key": "11",
+    "_type": "lotStatus",
+    "box": [
+     61.85,
+     50.23,
+     28.53,
+     19.21
+    ],
+    "lotId": "11",
+    "price": "",
+    "status": "available"
+   },
+   {
+    "_key": "12",
+    "_type": "lotStatus",
+    "box": [
+     65.33,
+     69.96,
+     32,
+     19
+    ],
+    "lotId": "12",
+    "price": "",
+    "status": "reserved"
+   }
+  ],
+  "programmeSlug": "terra-mare",
+  "updatedAt": "2026-10-26T02:02:04.750Z"
+ },
+ {
+  "_createdAt": "2026-09-07T04:19:32Z",
+  "_id": "programme-terra-mare",
+  "_rev": "ZYNsqCdp75KbvOXZgp2Xu5",
+  "_system": {
+   "base": {
+    "id": "programme-terra-mare",
+    "rev": "ZYNsqCdp75KbvOXZgZ52yN"
+   }
+  },
+  "_type": "programme",
+  "_updatedAt": "2026-09-28T09:37:25Z",
+  "brochureEn": {
+   "_type": "file",
+   "asset": {
+    "_ref": "file-cb0ea021cdffba16e1511f3eac5fc01f33ac5c1e-pdf",
+    "_type": "reference"
+   }
+  },
+  "brochureFr": {
+   "_type": "file",
+   "asset": {
+    "_ref": "file-e72ae526de660593d5716d2b2e7ed19a0f6ee8fe-pdf",
+    "_type": "reference"
+   }
+  },
+  "cardImage": {
+   "_type": "image",
+   "asset": {
+    "_ref": "image-66a6655a17acd05748efcb5969ada984c5f15327-1672x940-jpg",
+    "_type": "reference"
+   }
+  },
+  "facts": [
+   {
+    "_key": "mi4Oihf0EckwTd0lfAhhh9",
+    "_type": "localeString",
+    "en": "12 villas",
+    "fr": "12 villas"
+   },
+   {
+    "_key": "mi4Oihf0EckwTd0lfAhhlX",
+    "_type": "localeString",
+    "en": "2 types",
+    "fr": "2 typologies"
+   },
+   {
+    "_key": "mi4Oihf0EckwTd0lfAhhpv",
+    "_type": "localeString",
+    "en": "from ฿7.7 M",
+    "fr": "dès ฿7,7 M"
+   },
+   {
+    "_key": "mi4Oihf0EckwTd0lfAhhuJ",
+    "_type": "localeString",
+    "en": "Leasehold",
+    "fr": "Leasehold"
+   }
+  ],
+  "gallery": [
+   {
+    "_key": "g0",
+    "_type": "image",
+    "asset": {
+     "_ref": "image-a7a9208d595aafc3cf941c80a3cdac8632136a7e-1920x1079-jpg",
+     "_type": "reference"
+    }
+   },
+   {
+    "_key": "g1",
+    "_type": "image",
+    "asset": {
+     "_ref": "image-de19aff3c4ac6e21d48a04f79a72e4a4dcc66e1d-1920x1079-jpg",
+     "_type": "reference"
+    }
+   },
+   {
+    "_key": "g2",
+    "_type": "image",
+    "asset": {
+     "_ref": "image-fd713effae2230aa9c8d4a8582a46d70a4937f3c-1112x880-jpg",
+     "_type": "reference"
+    }
+   },
+   {
+    "_key": "g3",
+    "_type": "image",
+    "asset": {
+     "_ref": "image-b11a9bb5fb0330f5fa7646f1046d9ee2090c5642-1672x941-jpg",
+     "_type": "reference"
+    }
+   },
+   {
+    "_key": "g4",
+    "_type": "image",
+    "asset": {
+     "_ref": "image-a4dc96c5a04a940fa699fa9ec8d1255ccdcf4e5e-1672x941-jpg",
+     "_type": "reference"
+    }
+   },
+   {
+    "_key": "g5",
+    "_type": "image",
+    "asset": {
+     "_ref": "image-5c5892da39fd63e097a98ec913bedb30a275158e-1108x960-jpg",
+     "_type": "reference"
+    }
+   },
+   {
+    "_key": "g6",
+    "_type": "image",
+    "asset": {
+     "_ref": "image-e5acbfb0a9db0a22f4d59d0090d481bcf46da713-1108x960-jpg",
+     "_type": "reference"
+    }
+   },
+   {
+    "_key": "g7",
+    "_type": "image",
+    "asset": {
+     "_ref": "image-93c9876810e4401b0bb366aa50a133fcbec33c7c-1920x1079-jpg",
+     "_type": "reference"
+    }
+   },
+   {
+    "_key": "g8",
+    "_type": "image",
+    "asset": {
+     "_ref": "image-f97fd4c83c6ac548b24e865e905e0646adcd4069-1672x941-jpg",
+     "_type": "reference"
+    }
+   },
+   {
+    "_key": "g9",
+    "_type": "image",
+    "asset": {
+     "_ref": "image-6594b57b3c9a54ac9f2f893155bb28bb994e49a1-1492x1054-jpg",
+     "_type": "reference"
+    }
+   },
+   {
+    "_key": "g10",
+    "_type": "image",
+    "asset": {
+     "_ref": "image-9e78e331cf04de37ab548fd61f9335f99baefcc6-1920x1079-jpg",
+     "_type": "reference"
+    }
+   }
+  ],
+  "heroPoster": {
+   "_type": "image",
+   "asset": {
+    "_ref": "image-462835ef4114a825d51ae034d5968361ae567849-1600x900-jpg",
+    "_type": "reference"
+   }
+  },
+  "heroVideo": {
+   "_type": "file",
+   "asset": {
+    "_ref": "file-edd20903b5cb8f030a431cbdac6b4cba5bb5b898-mp4",
+    "_type": "reference"
+   }
+  },
+  "name": "Terra Mare",
+  "order": 10,
+  "pitch": {
+   "_type": "localeText",
+   "en": "12 contemporary 2- and 3-bedroom villas, each with its own private pool, in the heart of Bophut, one of the most iconic neighbourhoods in Koh Samui.",
+   "fr": "12 villas contemporaines de 2 et 3 chambres, chacune dotée de sa piscine privée, au cœur de Bophut, l'un des quartiers les plus emblématiques de Koh Samui."
+  },
+  "sim": {
+   "costs": 33,
+   "types": []
+  },
+  "slug": {
+   "_type": "slug",
+   "current": "terra-mare"
+  },
+  "status": "plan",
+  "statusLabel": {
+   "_type": "localeString",
+   "en": "Off-plan",
+   "fr": "Sur plan"
+  },
+  "zone": "Bophut, Koh Samui"
+ },
+ {
+  "_createdAt": "2026-09-07T08:56:11Z",
+  "_id": "programmePage-terra-mare",
+  "_rev": "Mtij2FIbO1I0nUyGx5gczF",
+  "_type": "programmePage",
+  "_updatedAt": "2026-09-21T08:01:53Z",
+  "inv_cta": {
+   "_type": "localeText",
+   "en": "We'll send you the full costed dossier",
+   "fr": "Nous vous envoyons le dossier chiffré complet"
+  },
+  "inv_faq": [
+   {
+    "_key": "k1mts34q75",
+    "_type": "object",
+    "a": {
+     "_type": "localeText",
+     "en": "A non-resident cannot hold the land in full freehold ownership in their own name, but can secure the use of the villa through a renewable long-term lease (leasehold), or via a Thai company structure. The arrangement is validated case by case by an independent firm.",
+     "fr": "Un non-résident ne peut pas détenir le terrain en pleine propriété à son nom, mais il peut sécuriser l'usage de la villa par un bail de longue durée (leasehold) renouvelable, ou via une structure de société thaïlandaise. Le montage est validé au cas par cas par un cabinet indépendant."
+    },
+    "q": {
+     "_type": "localeString",
+     "en": "Can a foreigner buy a villa in Thailand?",
+     "fr": "Un étranger peut-il acheter une villa en Thaïlande ?"
+    }
+   },
+   {
+    "_key": "k4lmts34q75",
+    "_type": "object",
+    "a": {
+     "_type": "localeText",
+     "en": "Construction of the villa, its private pool, its garden and its parking space. The land lease, maintenance charges, transfer fees and taxes are billed separately.",
+     "fr": "La construction de la villa, sa piscine privée, son jardin et sa place de parking. Le bail du terrain, les charges d'entretien, les frais de transfert et les taxes sont facturés séparément."
+    },
+    "q": {
+     "_type": "localeString",
+     "en": "What does the listed price cover?",
+     "fr": "Que couvre le prix affiché ?"
+    }
+   },
+   {
+    "_key": "k2mts34q75",
+    "_type": "object",
+    "a": {
+     "_type": "localeText",
+     "en": "Our local team can take care of marketing, guest check-in, cleaning and maintenance, with reporting of income and costs.",
+     "fr": "Notre équipe locale peut prendre en charge la commercialisation, l'accueil des voyageurs, le ménage et l'entretien, avec un reporting des revenus et des charges."
+    },
+    "q": {
+     "_type": "localeString",
+     "en": "Who handles the rental?",
+     "fr": "Qui s'occupe de la location ?"
+    }
+   },
+   {
+    "_key": "k4mmts34q75",
+    "_type": "object",
+    "a": {
+     "_type": "localeText",
+     "en": "Yes — it rises by 5% every 3 years over the full 30-year lease term, according to the schedule detailed above.",
+     "fr": "Oui — il progresse de 5 % tous les 3 ans sur toute la durée du bail de 30 ans, selon la grille détaillée ci-dessus."
+    },
+    "q": {
+     "_type": "localeString",
+     "en": "Can the lease rent change?",
+     "fr": "Le loyer du bail peut-il évoluer ?"
+    }
+   },
+   {
+    "_key": "k4nmts34q75",
+    "_type": "object",
+    "a": {
+     "_type": "localeText",
+     "en": "The customisation options (finishes, kitchen, bathroom) are set out in the contract pack handed over at reservation.",
+     "fr": "Les possibilités de personnalisation (finitions, cuisine, salle de bain) sont précisées dans le dossier contractuel remis à la réservation."
+    },
+    "q": {
+     "_type": "localeString",
+     "en": "Can the villa be customised?",
+     "fr": "Peut-on personnaliser la villa ?"
+    }
+   }
+  ],
+  "inv_faqEyebrow": {
+   "_type": "localeString",
+   "en": "Frequently asked questions",
+   "fr": "Questions fréquentes"
+  },
+  "inv_faqHeading": {
+   "_type": "localeText",
+   "en": "Investor FAQ",
+   "fr": "FAQ investisseurs"
+  },
+  "inv_faqNote": {
+   "_type": "localeText",
+   "en": "General information provided for guidance only. It does not constitute legal, tax or financial advice and must be validated with a Thai lawyer or notary before any commitment.",
+   "fr": "Informations générales fournies à titre indicatif. Elles ne constituent pas un conseil juridique, fiscal ou financier et doivent être validées avec un avocat ou notaire thaïlandais avant tout engagement."
+  },
+  "inv_heroTitle": {
+   "_type": "localeString",
+   "en": "Yield & acquisition",
+   "fr": "Rendement & acquisition"
+  },
+  "inv_leaseEyebrow": {
+   "_type": "localeString",
+   "en": "Lease & costs",
+   "fr": "Bail & charges"
+  },
+  "inv_leaseHeading": {
+   "_type": "localeText",
+   "en": "A 30-year land lease",
+   "fr": "Bail du terrain sur 30 ans"
+  },
+  "inv_leaseIntro": {
+   "_type": "localeText",
+   "en": "Starting rent: 8,250 THB / month (2-bedroom villa) or 8,500 THB / month (3-bedroom villa) for the first 3 years, then +5% every 3 years over the full lease term (30 years).",
+   "fr": "Loyer de départ : 8 250 THB / mois (villa 2 chambres) ou 8 500 THB / mois (villa 3 chambres) pour les 3 premières années, puis +5 % tous les 3 ans sur toute la durée du bail (30 ans)."
+  },
+  "inv_leaseNote": {
+   "_type": "localeText",
+   "en": "Schedule provided by the developer (Terra Mare brochure, updated September 2026), 30-year lease in 10 three-year tiers with a 5% increase at each renewal.",
+   "fr": "Grille communiquée par le promoteur (plaquette Terra Mare, mise à jour septembre 2026), bail de 30 ans en 10 paliers de 3 ans avec majoration de 5 % à chaque renouvellement."
+  },
+  "inv_leaseRows": [
+   {
+    "_key": "lease1",
+    "_type": "object",
+    "label": {
+     "_type": "localeString",
+     "en": "Tier 1 (years 1–3)",
+     "fr": "Palier 1 (années 1–3)"
+    },
+    "value": {
+     "_type": "localeString",
+     "en": "2BR 297,000 ฿ · 3BR 306,000 ฿",
+     "fr": "2 ch. 297 000 ฿ · 3 ch. 306 000 ฿"
+    }
+   },
+   {
+    "_key": "lease2",
+    "_type": "object",
+    "label": {
+     "_type": "localeString",
+     "en": "Tier 2 (years 4–6)",
+     "fr": "Palier 2 (années 4–6)"
+    },
+    "value": {
+     "_type": "localeString",
+     "en": "2BR 311,850 ฿ · 3BR 321,300 ฿",
+     "fr": "2 ch. 311 850 ฿ · 3 ch. 321 300 ฿"
+    }
+   },
+   {
+    "_key": "lease3",
+    "_type": "object",
+    "label": {
+     "_type": "localeString",
+     "en": "Tier 3 (years 7–9)",
+     "fr": "Palier 3 (années 7–9)"
+    },
+    "value": {
+     "_type": "localeString",
+     "en": "2BR 327,443 ฿ · 3BR 337,365 ฿",
+     "fr": "2 ch. 327 443 ฿ · 3 ch. 337 365 ฿"
+    }
+   },
+   {
+    "_key": "lease4",
+    "_type": "object",
+    "label": {
+     "_type": "localeString",
+     "en": "Tier 4 (years 10–12)",
+     "fr": "Palier 4 (années 10–12)"
+    },
+    "value": {
+     "_type": "localeString",
+     "en": "2BR 343,815 ฿ · 3BR 354,233 ฿",
+     "fr": "2 ch. 343 815 ฿ · 3 ch. 354 233 ฿"
+    }
+   },
+   {
+    "_key": "lease5",
+    "_type": "object",
+    "label": {
+     "_type": "localeString",
+     "en": "Tier 5 (years 13–15)",
+     "fr": "Palier 5 (années 13–15)"
+    },
+    "value": {
+     "_type": "localeString",
+     "en": "2BR 361,005 ฿ · 3BR 371,945 ฿",
+     "fr": "2 ch. 361 005 ฿ · 3 ch. 371 945 ฿"
+    }
+   },
+   {
+    "_key": "lease6",
+    "_type": "object",
+    "label": {
+     "_type": "localeString",
+     "en": "Tier 6 (years 16–18)",
+     "fr": "Palier 6 (années 16–18)"
+    },
+    "value": {
+     "_type": "localeString",
+     "en": "2BR 379,056 ฿ · 3BR 390,542 ฿",
+     "fr": "2 ch. 379 056 ฿ · 3 ch. 390 542 ฿"
+    }
+   },
+   {
+    "_key": "lease7",
+    "_type": "object",
+    "label": {
+     "_type": "localeString",
+     "en": "Tier 7 (years 19–21)",
+     "fr": "Palier 7 (années 19–21)"
+    },
+    "value": {
+     "_type": "localeString",
+     "en": "2BR 398,008 ฿ · 3BR 410,069 ฿",
+     "fr": "2 ch. 398 008 ฿ · 3 ch. 410 069 ฿"
+    }
+   },
+   {
+    "_key": "lease8",
+    "_type": "object",
+    "label": {
+     "_type": "localeString",
+     "en": "Tier 8 (years 22–24)",
+     "fr": "Palier 8 (années 22–24)"
+    },
+    "value": {
+     "_type": "localeString",
+     "en": "2BR 417,909 ฿ · 3BR 430,573 ฿",
+     "fr": "2 ch. 417 909 ฿ · 3 ch. 430 573 ฿"
+    }
+   },
+   {
+    "_key": "lease9",
+    "_type": "object",
+    "label": {
+     "_type": "localeString",
+     "en": "Tier 9 (years 25–27)",
+     "fr": "Palier 9 (années 25–27)"
+    },
+    "value": {
+     "_type": "localeString",
+     "en": "2BR 438,804 ฿ · 3BR 452,101 ฿",
+     "fr": "2 ch. 438 804 ฿ · 3 ch. 452 101 ฿"
+    }
+   },
+   {
+    "_key": "lease10",
+    "_type": "object",
+    "label": {
+     "_type": "localeString",
+     "en": "Tier 10 (years 28–30)",
+     "fr": "Palier 10 (années 28–30)"
+    },
+    "value": {
+     "_type": "localeString",
+     "en": "2BR 460,744 ฿ · 3BR 474,706 ฿",
+     "fr": "2 ch. 460 744 ฿ · 3 ch. 474 706 ฿"
+    }
+   }
+  ],
+  "inv_leaseTotalLabel": {
+   "_type": "localeString",
+   "en": "Total over 30 years",
+   "fr": "Total sur 30 ans"
+  },
+  "inv_leaseTotalValue": {
+   "_type": "localeString",
+   "en": "2BR 3,735,634 ฿ · 3BR 3,848,835 ฿",
+   "fr": "2 ch. 3 735 634 ฿ · 3 ch. 3 848 835 ฿"
+  },
+  "inv_sim": {
+   "_type": "object",
+   "costs": 33,
+   "defaultScenario": 1,
+   "horizons": [
+    1,
+    5,
+    10
+   ],
+   "plotLabel": {
+    "_type": "localeString",
+    "en": "Choose your villa",
+    "fr": "Choisissez votre villa"
+   },
+   "plots": [
+    {
+     "_key": "k4omts34q75",
+     "_type": "object",
+     "name": {
+      "_type": "localeString",
+      "en": "2-Bedroom Villa",
+      "fr": "Villa 2 Chambres"
+     },
+     "price": 7700000
+    },
+    {
+     "_key": "k4pmts34q75",
+     "_type": "object",
+     "name": {
+      "_type": "localeString",
+      "en": "3-Bedroom Villa",
+      "fr": "Villa 3 Chambres"
+     },
+     "price": 9300000
+    }
+   ],
+   "scenarios": [
+    {
+     "_key": "k4qmts34q75",
+     "_type": "object",
+     "adr": 4800,
+     "name": {
+      "_type": "localeString",
+      "en": "Low case",
+      "fr": "Base basse"
+     },
+     "nights": 150
+    },
+    {
+     "_key": "k4rmts34q75",
+     "_type": "object",
+     "adr": 5500,
+     "name": {
+      "_type": "localeString",
+      "en": "Mid case",
+      "fr": "Base médiane"
+     },
+     "nights": 180
+    },
+    {
+     "_key": "k4smts34q75",
+     "_type": "object",
+     "adr": 6500,
+     "name": {
+      "_type": "localeString",
+      "en": "High case",
+      "fr": "Base haute"
+     },
+     "nights": 205
+    }
+   ]
+  },
+  "inv_simBody": {
+   "_type": "localeText",
+   "en": "Choose a villa and a rental scenario — or freely adjust the nights let and the average nightly rate.",
+   "fr": "Choisissez une villa et un scénario locatif — ou ajustez librement les nuits louées et le tarif moyen."
+  },
+  "inv_simEyebrow": {
+   "_type": "localeString",
+   "en": "Simulator",
+   "fr": "Simulateur"
+  },
+  "inv_simHeading": {
+   "_type": "localeText",
+   "en": "Estimate your yield",
+   "fr": "Estimez votre rendement"
+  },
+  "inv_simNote": {
+   "_type": "localeText",
+   "en": "Gross yield = annual rental income ÷ acquisition price. Net yield after deducting roughly 33% of costs (lease, maintenance, management) — excluding transfer fees and taxes. Indicative benchmarks for a villa with private pool in Koh Samui, not specific to the Bophut area: ฿4,800–6,500 per night, 150–205 nights let per year. These assumptions have not been checked against local market data and must be calibrated before any investment decision; they do not constitute investment advice.",
+   "fr": "Rendement brut = revenu locatif annuel ÷ prix d'acquisition. Rendement net après déduction d'environ 33 % de charges (bail, entretien, gestion) — hors frais de transfert et taxes. Repères indicatifs pour une villa avec piscine privée à Koh Samui, non spécifiques au secteur de Bophut : ฿4 800–6 500 par nuit, 150–205 nuits louées par an. Ces hypothèses n'ont pas été vérifiées auprès de données de marché locales et doivent être calibrées avant toute décision d'investissement ; elles ne constituent pas un conseil en investissement."
+  },
+  "inv_steps": [
+   {
+    "_key": "step1",
+    "_type": "object",
+    "body": {
+     "_type": "localeText",
+     "en": "Signing of the reservation contract and deposit paid to the appointed lawyer, held in escrow.",
+     "fr": "Signature du contrat de réservation et dépôt versé à l'avocat mandaté, conservé en séquestre."
+    },
+    "label": {
+     "_type": "localeString",
+     "en": "Step 1",
+     "fr": "Étape 1"
+    },
+    "pct": {
+     "_type": "localeString",
+     "en": "10%",
+     "fr": "10 %"
+    },
+    "title": {
+     "_type": "localeString",
+     "en": "Reservation",
+     "fr": "Réservation"
+    }
+   },
+   {
+    "_key": "step2",
+    "_type": "object",
+    "body": {
+     "_type": "localeText",
+     "en": "Payment on obtaining the building permit and authorisation to start works.",
+     "fr": "Versement à l'obtention du permis de construire et à l'autorisation de démarrer les travaux."
+    },
+    "label": {
+     "_type": "localeString",
+     "en": "Step 2",
+     "fr": "Étape 2"
+    },
+    "pct": {
+     "_type": "localeString",
+     "en": "30%",
+     "fr": "30 %"
+    },
+    "title": {
+     "_type": "localeString",
+     "en": "Building permit",
+     "fr": "Permis de construire"
+    }
+   },
+   {
+    "_key": "step3",
+    "_type": "object",
+    "body": {
+     "_type": "localeText",
+     "en": "On completion of the ground-floor structure and the pool.",
+     "fr": "À l'achèvement de la structure du rez-de-chaussée et de la piscine."
+    },
+    "label": {
+     "_type": "localeString",
+     "en": "Step 3",
+     "fr": "Étape 3"
+    },
+    "pct": {
+     "_type": "localeString",
+     "en": "30%",
+     "fr": "30 %"
+    },
+    "title": {
+     "_type": "localeString",
+     "en": "Ground floor & pool",
+     "fr": "Rez-de-chaussée & piscine"
+    }
+   },
+   {
+    "_key": "step4",
+    "_type": "object",
+    "body": {
+     "_type": "localeText",
+     "en": "On completion of the roof frame and covering.",
+     "fr": "À l'achèvement de la charpente et de la couverture de toiture."
+    },
+    "label": {
+     "_type": "localeString",
+     "en": "Step 4",
+     "fr": "Étape 4"
+    },
+    "pct": {
+     "_type": "localeString",
+     "en": "15%",
+     "fr": "15 %"
+    },
+    "title": {
+     "_type": "localeString",
+     "en": "Roof completion",
+     "fr": "Toiture"
+    }
+   },
+   {
+    "_key": "step5",
+    "_type": "object",
+    "body": {
+     "_type": "localeText",
+     "en": "On completion of the brick walls and interior/exterior renders.",
+     "fr": "À l'achèvement des murs en briques et des enduits intérieurs/extérieurs."
+    },
+    "label": {
+     "_type": "localeString",
+     "en": "Step 5",
+     "fr": "Étape 5"
+    },
+    "pct": {
+     "_type": "localeString",
+     "en": "13%",
+     "fr": "13 %"
+    },
+    "title": {
+     "_type": "localeString",
+     "en": "Walls & rendering",
+     "fr": "Murs & enduits"
+    }
+   },
+   {
+    "_key": "step6",
+    "_type": "object",
+    "body": {
+     "_type": "localeText",
+     "en": "Keys handed over on completion.",
+     "fr": "Remise des clés à la livraison."
+    },
+    "label": {
+     "_type": "localeString",
+     "en": "Step 6",
+     "fr": "Étape 6"
+    },
+    "pct": {
+     "_type": "localeString",
+     "en": "2%",
+     "fr": "2 %"
+    },
+    "title": {
+     "_type": "localeString",
+     "en": "Handover",
+     "fr": "Livraison"
+    }
+   }
+  ],
+  "inv_stepsEyebrow": {
+   "_type": "localeString",
+   "en": "Off-plan purchase",
+   "fr": "Achat sur plan"
+  },
+  "inv_stepsHeading": {
+   "_type": "localeText",
+   "en": "A six-step payment schedule",
+   "fr": "Échéancier en six étapes"
+  },
+  "inv_stepsNote": {
+   "_type": "localeText",
+   "en": "Indicative schedule, the same across all layouts. Percentages calculated on the total price. Exact terms are set contractually on a case-by-case basis at reservation.",
+   "fr": "Échéancier indicatif, identique pour toutes les typologies. Pourcentages calculés sur le prix total. Modalités exactes contractualisées au cas par cas à la réservation."
+  },
+  "inv_stepsProse": {
+   "_type": "localeText",
+   "en": "The acquisition price is paid in stages, as the works progress, on a schedule tied to the construction milestones (permit, structure, second fix, finishes and handover). The detail of the milestones and their associated percentages is set out in the contract pack handed over at reservation.",
+   "fr": "Le prix d'acquisition est réglé par étapes, au fil de l'avancement du chantier, selon un échéancier lié aux jalons de construction (permis, structure, second œuvre, finitions et livraison). Le détail des jalons et des pourcentages associés est communiqué dans le dossier contractuel remis à la réservation."
+  },
+  "loc_body": {
+   "_type": "localeText",
+   "en": "Terra Mare sits in Bophut, steps from the beach, between unspoilt nature and the area's best-known addresses.",
+   "fr": "Terra Mare est implanté à Bophut, à quelques pas de la plage, entre nature préservée et adresses réputées du secteur."
+  },
+  "loc_cta": {
+   "_type": "localeText",
+   "en": "We'll send you the exact location on request",
+   "fr": "Nous vous envoyons la localisation exacte sur demande"
+  },
+  "loc_distances": [
+   {
+    "_key": "k43mts34q75",
+    "_type": "object",
+    "label": {
+     "_type": "localeString",
+     "en": "Nearest beach — W Beach",
+     "fr": "Plage la plus proche — W Beach"
+    },
+    "value": {
+     "_type": "localeString",
+     "en": "200 m",
+     "fr": "200 m"
+    }
+   },
+   {
+    "_key": "k44mts34q75",
+    "_type": "object",
+    "label": {
+     "_type": "localeString",
+     "en": "Bo Phut Beach",
+     "fr": "Bo Phut Beach"
+    },
+    "value": {
+     "_type": "localeString",
+     "en": "270 m",
+     "fr": "270 m"
+    }
+   },
+   {
+    "_key": "k45mts34q75",
+    "_type": "object",
+    "label": {
+     "_type": "localeString",
+     "en": "Cash machine (ATM)",
+     "fr": "Distributeur (ATM)"
+    },
+    "value": {
+     "_type": "localeString",
+     "en": "660 m",
+     "fr": "660 m"
+    }
+   },
+   {
+    "_key": "k46mts34q75",
+    "_type": "object",
+    "label": {
+     "_type": "localeString",
+     "en": "Fisherman's Village",
+     "fr": "Fisherman's Village"
+    },
+    "value": {
+     "_type": "localeString",
+     "en": "2.23 km",
+     "fr": "2,23 km"
+    }
+   },
+   {
+    "_key": "k47mts34q75",
+    "_type": "object",
+    "label": {
+     "_type": "localeString",
+     "en": "Samui International Airport (USM)",
+     "fr": "Aéroport international de Samui (USM)"
+    },
+    "value": {
+     "_type": "localeString",
+     "en": "5.77 km",
+     "fr": "5,77 km"
+    }
+   },
+   {
+    "_key": "k48mts34q75",
+    "_type": "object",
+    "label": {
+     "_type": "localeString",
+     "en": "Central Festival Samui",
+     "fr": "Central Festival Samui"
+    },
+    "value": {
+     "_type": "localeString",
+     "en": "6.63 km",
+     "fr": "6,63 km"
+    }
+   }
+  ],
+  "loc_eyebrow": {
+   "_type": "localeString",
+   "en": "Distances",
+   "fr": "Distances"
+  },
+  "loc_heading": {
+   "_type": "localeText",
+   "en": "At the heart of the island's liveliest district",
+   "fr": "Au cœur du quartier le plus vivant de l'île"
+  },
+  "loc_heroEyebrow": {
+   "_type": "localeString",
+   "en": "Location",
+   "fr": "Localisation"
+  },
+  "loc_heroTitle": {
+   "_type": "localeString",
+   "en": "Bophut, north coast",
+   "fr": "Bophut, côte nord"
+  },
+  "loc_island": [
+   {
+    "_key": "k49mts34q75",
+    "_type": "numItem",
+    "body": {
+     "_type": "localeText",
+     "en": "Koh Samui's historic fishing village, restored into a lively street of restaurants, galleries and a night market.",
+     "fr": "Le village de pêcheurs historique de Koh Samui, restauré en une rue animée de restaurants, galeries et marché de nuit."
+    },
+    "num": "01",
+    "title": {
+     "_type": "localeString",
+     "en": "Fisherman's Village",
+     "fr": "Fisherman's Village"
+    }
+   },
+   {
+    "_key": "k4amts34q75",
+    "_type": "numItem",
+    "body": {
+     "_type": "localeText",
+     "en": "Bophut is one of the districts closest to Koh Samui airport, serving Bangkok and many regional routes.",
+     "fr": "Bophut est l'un des quartiers les plus proches de l'aéroport de Koh Samui, desservant Bangkok et de nombreuses liaisons régionales."
+    },
+    "num": "02",
+    "title": {
+     "_type": "localeString",
+     "en": "Airport nearby",
+     "fr": "Aéroport à proximité"
+    }
+   },
+   {
+    "_key": "k4bmts34q75",
+    "_type": "numItem",
+    "body": {
+     "_type": "localeText",
+     "en": "A wooded seafront setting, right next to well-known addresses such as Fair House Villas & Spa.",
+     "fr": "Un environnement boisé au bord de mer, à proximité immédiate d'adresses réputées comme Fair House Villas & Spa."
+    },
+    "num": "03",
+    "title": {
+     "_type": "localeString",
+     "en": "Nature & quiet",
+     "fr": "Nature & tranquillité"
+    }
+   }
+  ],
+  "loc_islandEyebrow": {
+   "_type": "localeString",
+   "en": "The island",
+   "fr": "L'île"
+  },
+  "loc_islandHeading": {
+   "_type": "localeText",
+   "en": "Why Bophut",
+   "fr": "Pourquoi Bophut"
+  },
+  "loc_poiEyebrow": {
+   "_type": "localeString",
+   "en": "Points of interest nearby",
+   "fr": "Points d'intérêt à proximité"
+  },
+  "loc_poiHeading": {
+   "_type": "localeText",
+   "en": "Real distances from Terra Mare",
+   "fr": "Distances réelles depuis Terra Mare"
+  },
+  "loc_poiNote": {
+   "_type": "localeText",
+   "en": "Driving distances measured from the Terra Mare villa (Google Maps). May vary depending on the route.",
+   "fr": "Distances routières mesurées depuis la villa Terra Mare (Google Maps). Susceptibles de varier selon l'itinéraire."
+  },
+  "programmeSlug": "terra-mare",
+  "res_cta": {
+   "_type": "localeText",
+   "en": "Receive the full dossier for the residence",
+   "fr": "Recevez le dossier complet de la résidence"
+  },
+  "res_eyebrow": {
+   "_type": "localeString",
+   "en": "Contemporary architecture",
+   "fr": "Architecture contemporaine"
+  },
+  "res_heading": {
+   "_type": "localeText",
+   "en": "Living among stone, timber and pool",
+   "fr": "Vivre entre pierre, bois et piscine"
+  },
+  "res_paragraphs": [
+   {
+    "_type": "localeText",
+    "en": "The 12 Terra Mare villas share a single architectural language: low roofs with wide eaves, large sliding bays and natural materials — timber, stone and pale renders. Each villa plan brings the indoor living room into dialogue with the terrace and the pool, for a life firmly turned outward.",
+    "fr": "Les 12 villas de Terra Mare partagent une même écriture architecturale : toitures basses à larges débords, grandes baies coulissantes et matériaux naturels — bois, pierre et enduits clairs. Chaque plan de villa fait dialoguer le séjour intérieur avec la terrasse et la piscine, pour une vie résolument tournée vers l'extérieur."
+   },
+   {
+    "_type": "localeText",
+    "en": "Each villa has its own pool, a landscaped garden and a private parking space. A pergola shelters an outdoor kitchen area and a garden lounge, a natural extension of indoor life.",
+    "fr": "Chaque villa dispose de sa propre piscine, d'un jardin paysager et d'une place de parking privée. Une pergola abrite un espace cuisine extérieur et un salon de jardin, prolongement naturel de la vie intérieure."
+   }
+  ],
+  "res_specs": [
+   {
+    "_key": "k3lmts34q75",
+    "_type": "specGroup",
+    "rows": [
+     {
+      "_key": "k3gmts34q75",
+      "_type": "object",
+      "label": {
+       "_type": "localeString",
+       "en": "Total villas",
+       "fr": "Total villas"
+      },
+      "value": {
+       "_type": "localeString",
+       "en": "12 individual units",
+       "fr": "12 unités individuelles"
+      }
+     },
+     {
+      "_key": "k3hmts34q75",
+      "_type": "object",
+      "label": {
+       "_type": "localeString",
+       "en": "3-bedroom villas",
+       "fr": "Villas 3 chambres"
+      },
+      "value": {
+       "_type": "localeString",
+       "en": "8 units",
+       "fr": "8 unités"
+      }
+     },
+     {
+      "_key": "k3imts34q75",
+      "_type": "object",
+      "label": {
+       "_type": "localeString",
+       "en": "2-bedroom villas",
+       "fr": "Villas 2 chambres"
+      },
+      "value": {
+       "_type": "localeString",
+       "en": "4 units",
+       "fr": "4 unités"
+      }
+     },
+     {
+      "_key": "k3jmts34q75",
+      "_type": "object",
+      "label": {
+       "_type": "localeString",
+       "en": "Plot area",
+       "fr": "Surface des parcelles"
+      },
+      "value": {
+       "_type": "localeString",
+       "en": "300 to 400 m² depending on the villa",
+       "fr": "300 à 400 m² selon la villa"
+      }
+     },
+     {
+      "_key": "k3kmts34q75",
+      "_type": "object",
+      "label": {
+       "_type": "localeString",
+       "en": "Total project area",
+       "fr": "Surface totale du programme"
+      },
+      "value": {
+       "_type": "localeString",
+       "en": "4,460 m²",
+       "fr": "4 460 m²"
+      }
+     }
+    ],
+    "title": {
+     "_type": "localeString",
+     "en": "Make-up of the residence",
+     "fr": "Composition de la résidence"
+    }
+   },
+   {
+    "_key": "k3qmts34q75",
+    "_type": "specGroup",
+    "rows": [
+     {
+      "_key": "k3mmts34q75",
+      "_type": "object",
+      "label": {
+       "_type": "localeString",
+       "en": "Private pool",
+       "fr": "Piscine privée"
+      },
+      "value": {
+       "_type": "localeString",
+       "en": "Not shared, one per plot",
+       "fr": "Non partagée, propre à chaque parcelle"
+      }
+     },
+     {
+      "_key": "k3nmts34q75",
+      "_type": "object",
+      "label": {
+       "_type": "localeString",
+       "en": "Outdoor kitchen",
+       "fr": "Cuisine extérieure"
+      },
+      "value": {
+       "_type": "localeString",
+       "en": "Covered area under a pergola",
+       "fr": "Espace couvert sous pergola"
+      }
+     },
+     {
+      "_key": "k3omts34q75",
+      "_type": "object",
+      "label": {
+       "_type": "localeString",
+       "en": "Parking",
+       "fr": "Stationnement"
+      },
+      "value": {
+       "_type": "localeString",
+       "en": "Private space on the plot",
+       "fr": "Place privée sur la parcelle"
+      }
+     },
+     {
+      "_key": "k3pmts34q75",
+      "_type": "object",
+      "label": {
+       "_type": "localeString",
+       "en": "Garden",
+       "fr": "Jardin"
+      },
+      "value": {
+       "_type": "localeString",
+       "en": "Landscaped, enclosed by a boundary wall",
+       "fr": "Paysager, clos par un mur d'enceinte"
+      }
+     }
+    ],
+    "title": {
+     "_type": "localeString",
+     "en": "Features common to every villa",
+     "fr": "Prestations communes à chaque villa"
+    }
+   }
+  ],
+  "res_specsIntro": {
+   "_type": "object",
+   "eyebrow": {
+    "_type": "localeString",
+    "en": "One plan per villa",
+    "fr": "Un plan par villa"
+   },
+   "heading": {
+    "_type": "localeText",
+    "en": "12 villas, 2 layouts",
+    "fr": "12 villas, 2 typologies"
+   }
+  },
+  "res_specsNote": {
+   "_type": "localeText",
+   "en": "Artist's impressions. Interior fit-out and furniture delivered to be confirmed with the developer's contract pack.",
+   "fr": "Vues d'artiste. Aménagement intérieur et mobilier livrés à confirmer avec le dossier contractuel du promoteur."
+  },
+  "title": "Terra Mare",
+  "vil_body": {
+   "_type": "localeText",
+   "en": "8 three-bedroom villas and 4 two-bedroom villas, each with its own private pool and parking.",
+   "fr": "8 villas de 3 chambres et 4 villas de 2 chambres, chacune avec sa piscine privée et son parking."
+  },
+  "vil_cardsNote": {
+   "_type": "localeText",
+   "en": "Starting prices. Areas and pool dimensions indicative, varying by plot (12 plots in total, 300 to 400 m²) — to be confirmed on the final drawings. Artist's impressions.",
+   "fr": "Prix de départ. Surfaces et dimensions de piscine indicatives, variables selon la parcelle (12 parcelles au total, 300 à 400 m²) — à confirmer sur plan définitif. Vues d'artiste."
+  },
+  "vil_cta": {
+   "_type": "localeText",
+   "en": "Book a viewing, on site or by video call",
+   "fr": "Réservez une visite, sur place ou en visioconférence"
+  },
+  "vil_eyebrow": {
+   "_type": "localeString",
+   "en": "Availability",
+   "fr": "Disponibilités"
+  },
+  "vil_galEyebrow": {
+   "_type": "localeString",
+   "en": "Gallery",
+   "fr": "Galerie"
+  },
+  "vil_galHeading": {
+   "_type": "localeText",
+   "en": "Artist's impressions & plans",
+   "fr": "Vues d'artiste & plans"
+  },
+  "vil_galNote2": {
+   "_type": "localeText",
+   "en": "Photos: non-contractual 3D artist's impressions. Plans: architectural documents supplied by the developer, to be confirmed on the final drawings.",
+   "fr": "Photos : vues d'artiste 3D non contractuelles. Plans : documents architecturaux fournis par le promoteur, à confirmer sur plan définitif."
+  },
+  "vil_heading": {
+   "_type": "localeText",
+   "en": "12 villas, 2 configurations",
+   "fr": "12 villas, 2 configurations"
+  }
+ }
+]

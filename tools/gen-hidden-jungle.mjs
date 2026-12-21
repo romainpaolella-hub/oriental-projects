@@ -18,7 +18,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'public');
 const IMG = '/images/hidden-jungle/';
-const CSS_V = '20261218', CMS_V = '20261218', SITE_V = '20261221', PLAN_V = '20261221';
+const CSS_V = '20261218', CMS_V = '20261218', SITE_V = '20261222', PLAN_V = '20261221';
 const SITE = 'https://kohsamuiestate.com';
 
 /* ------------------------------------------------------------------ DONNÉES (brochure) */

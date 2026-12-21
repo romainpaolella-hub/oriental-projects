@@ -32,16 +32,16 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 /* ------------------------------------------------------------------ catalogue (vérifié sur les fiches et Sanity) */
 const H = (fr, en) => ({ fr, en });
 const CATALOG = {
-  'terra-mare': {
-    name: 'Terra Mare', zone: 'bophut', kind: 'plan', price: 7700000, lots: true,
-    zoneLabel: H('Bophut', 'Bophut'), badge: H('Sur plan', 'Off-plan'),
-    type: H('12 villas de 2 et 3 chambres', '12 villas, 2 and 3 bedrooms'),
+  'kalaya-residence': {
+    name: 'Kalaya Residence', zone: 'maenam', kind: 'plan', price: 7700000, lots: true,
+    zoneLabel: H('Maenam (Lomprayah)', 'Maenam (Lomprayah)'), badge: H('Sur plan', 'Off-plan'),
+    type: H('10 villas de 2 et 3 chambres', '10 villas, 2 and 3 bedrooms'),
     surface: H('102 m² (2 ch.) · 130 m² (3 ch.) intérieurs', '102 sqm (2-bed) · 130 sqm (3-bed) interior'),
     priceText: H(`dès ${thb(7700000, 'fr')} (2 ch.) · ${thb(9300000, 'fr')} (3 ch.)`, `from ${thb(7700000, 'en')} (2-bed) · ${thb(9300000, 'en')} (3-bed)`),
-    facts: { fr: ['Piscine privée d’environ 3 × 10 m', 'Parcelles de 300 à 400 m²', 'Bail foncier de 30 ans', 'À 200 m de la plage'], en: ['Private pool of about 3 × 10 m', 'Plots of 300 to 400 sqm', '30-year land lease', '200 m from the beach'] },
-    blurb: H('Douze villas individuelles, à 200 m de la plage de Bophut.', 'Twelve detached villas, 200 m from Bophut beach.'),
-    href: H('/terra-mare/', '/en/terra-mare/index.html'), img: 'terra-mare/ext-dusk.jpg',
-    alt: H('Terra Mare : villa avec piscine privée à Bophut, Koh Samui', 'Terra Mare: villa with private pool in Bophut, Koh Samui'),
+    facts: { fr: ['Piscine privée de 8 × 3 m ou 10 × 3 m', 'Parcelles de 334 à 593 m²', 'À 400 m de la plage et de l’embarcadère de Lomprayah', 'Plan interactif avec la disponibilité de chaque villa'], en: ['Private pool of 8 × 3 m or 10 × 3 m', 'Plots of 334 to 593 sqm', '400 m from the beach and Lomprayah pier', 'Interactive plan showing each villa’s availability'] },
+    blurb: H('Dix villas privées avec piscine, à 400 m de la plage et de l’embarcadère de Lomprayah.', 'Ten private pool villas, 400 m from the beach and Lomprayah pier.'),
+    href: H('/kalaya-residence/', '/en/kalaya-residence/index.html'), img: 'kalaya-residence/villa-ext-1.jpg',
+    alt: H('Kalaya Residence : villa avec piscine privée à Mae Nam, Koh Samui', 'Kalaya Residence: villa with private pool in Mae Nam, Koh Samui'),
   },
   'baan-lyla': {
     name: 'Baan Lyla', zone: 'maenam', kind: 'plan', price: 7900000, lots: true,
@@ -183,8 +183,8 @@ for (const p of Object.values(PAGES)) {
 const U = (id, l) => PAGES[id].url[l];
 
 const byZone = (z) => Object.entries(CATALOG).filter(([, v]) => v.zone === z).map(([k]) => k);
-const BOPHUT = ['terra-mare', 'palm-sea-view', 'ocean-180', 'luxury-dream-house-sea-view'];
-const MAENAM = ['baan-lyla', 'sea-view', 'villa-lilouana', 'hidden-jungle'];
+const BOPHUT = ['palm-sea-view', 'ocean-180', 'luxury-dream-house-sea-view'];
+const MAENAM = ['kalaya-residence', 'baan-lyla', 'sea-view', 'villa-lilouana', 'hidden-jungle'];
 const UNDER = Object.entries(CATALOG).filter(([, v]) => v.price < 10000000).sort((a, b) => a[1].price - b[1].price).map(([k]) => k);
 const OVER = Object.entries(CATALOG).filter(([, v]) => v.price >= 10000000).sort((a, b) => a[1].price - b[1].price).map(([k]) => k);
 
@@ -199,9 +199,9 @@ const CONTENT = {
       intro: ['Koh Samui Estate présente aujourd’hui douze biens : des programmes sur plan, une résidence en construction et des villas déjà livrées, de ฿3 600 000 à ฿129 000 000. Le plus simple est de partir de votre critère principal : le quartier, qui détermine l’ambiance, la distance à l’aéroport et aux plages, ou le budget, qui détermine le type de bien.', 'Les prix indiqués sont les prix de départ des fiches, hors frais de transfert et taxes. Chaque bien garde son statut : sur plan, en construction, disponible ou pas encore lancé.'],
       pickT: 'Choisir par quartier ou par budget',
       picks: [
-        ['bophut', 'Villas à vendre à Bophut', 'Quatre biens sur la côte nord, du programme de douze villas à 200 m de la plage à la résidence de 530 m² sur les hauteurs.'],
-        ['maenam', 'Villas à vendre à Maenam', 'Quatre biens dans la partie calme de la côte nord : plage de quatre kilomètres, vie de village, prix plus accessibles.'],
-        ['under', 'Villas à moins de 10 millions de bahts', 'Sept biens, d’un studio-villa meublé à Lipa Noi aux villas de trois chambres de Bophut et Maenam.'],
+        ['bophut', 'Villas à vendre à Bophut', 'Trois biens sur les hauteurs de la côte nord, avec vue mer : de deux villas de 150 m² à la résidence de 530 m².'],
+        ['maenam', 'Villas à vendre à Maenam', 'Cinq biens dans la partie calme de la côte nord : plage de quatre kilomètres, vie de village, prix plus accessibles.'],
+        ['under', 'Villas à moins de 10 millions de bahts', 'Sept biens, d’un studio-villa meublé à Lipa Noi aux villas de trois chambres de Maenam.'],
         ['over', 'Villas à plus de 10 millions de bahts', 'Cinq biens, de la villa clé en main à ฿11,9 M à la villa signature de 1 000 m².'],
       ],
       tableT: 'Tous les biens en un tableau', tableIntro: 'Du moins cher au plus cher, avec le quartier, le type de bien et le statut.',
@@ -224,9 +224,9 @@ const CONTENT = {
       intro: ['Koh Samui Estate currently presents twelve properties: off-plan programmes, a residence under construction and completed villas, from ฿3,600,000 to ฿129,000,000. The simplest way in is your main criterion: the area, which sets the atmosphere and the distance to the airport and beaches, or the budget, which sets the type of property.', 'Prices shown are the starting prices on each listing, before transfer fees and taxes. Every property keeps its status: off-plan, under construction, available or not yet launched.'],
       pickT: 'Choose by area or by budget',
       picks: [
-        ['bophut', 'Villas for sale in Bophut', 'Four properties on the north coast, from a twelve-villa programme 200 m from the beach to a 530 sqm residence in the hills.'],
-        ['maenam', 'Villas for sale in Maenam', 'Four properties in the quiet part of the north coast: a four-kilometre beach, village life, more accessible prices.'],
-        ['under', 'Villas under 10 million baht', 'Seven properties, from a furnished studio-villa in Lipa Noi to three-bedroom villas in Bophut and Maenam.'],
+        ['bophut', 'Villas for sale in Bophut', 'Three properties in the hills of the north coast, with sea views: from two 150 sqm villas to a 530 sqm residence.'],
+        ['maenam', 'Villas for sale in Maenam', 'Five properties in the quiet part of the north coast: a four-kilometre beach, village life, more accessible prices.'],
+        ['under', 'Villas under 10 million baht', 'Seven properties, from a furnished studio-villa in Lipa Noi to three-bedroom villas in Maenam.'],
         ['over', 'Villas over 10 million baht', 'Five properties, from a turnkey villa at ฿11.9 M to a 1,000 sqm signature villa.'],
       ],
       tableT: 'Every property in one table', tableIntro: 'From the lowest to the highest price, with the area, the type of property and its status.',
@@ -244,55 +244,53 @@ const CONTENT = {
   bophut: {
     fr: {
       title: 'Villas à vendre à Bophut, Koh Samui | Koh Samui Estate',
-      desc: 'Villas avec piscine à vendre à Bophut, côte nord de Koh Samui : Terra Mare, Palm Sea View, Luxury Dream House et Ocean 180. Prix, surfaces, régime foncier et statut de chaque bien.',
+      desc: 'Villas avec piscine à vendre à Bophut, côte nord de Koh Samui : Palm Sea View, Luxury Dream House Sea View et Ocean 180. Prix, surfaces, régime foncier et statut de chaque bien.',
       eyebrow: 'Côte nord · Koh Samui', h1: 'Villas à vendre à Bophut',
-      sub: 'Quatre adresses à Bophut : de douze villas à 200 m de la plage à une résidence de 530 m² sur les hauteurs.',
+      sub: 'Trois adresses sur les hauteurs de Bophut, avec vue mer : de deux villas de 150 m² à une résidence de 530 m².',
       h2: 'Bophut : le village de pêcheurs et la mer',
       intro: [
         'Bophut occupe la côte nord de Koh Samui. Le quartier est connu pour son Fisherman’s Village, ancien village de pêcheurs devenu une rue de restaurants, de galeries et de marché nocturne, et pour sa proximité avec l’aéroport : Bo Phut est l’un des quartiers les plus proches de l’aéroport de Koh Samui.',
-        'Nos quatre biens se répartissent en deux situations. Terra Mare est près de la plage : 200 m de W Beach et 270 m de Bo Phut Beach. Palm Sea View, Luxury Dream House Sea View et Ocean 180 sont sur les hauteurs, avec un panorama sur la mer.',
+        'Nos trois biens sont sur les hauteurs, avec un panorama sur la mer : Palm Sea View, Luxury Dream House Sea View et Ocean 180. Pour une adresse plus proche de la plage et à des prix plus accessibles, voyez Maenam.',
       ],
       cardsT: 'Les biens à vendre à Bophut',
-      tableT: 'Comparer les quatre biens', tableIntro: 'Surfaces et prix de départ communiqués par les vendeurs, hors frais de transfert et taxes.',
-      textT: 'Plage ou hauteurs : comment choisir',
+      tableT: 'Comparer les trois biens', tableIntro: 'Surfaces et prix de départ communiqués par les vendeurs, hors frais de transfert et taxes.',
+      textT: 'Hauteurs et vue mer : comment choisir',
       text: [
-        '<strong>Près de la plage.</strong> Terra Mare est le programme à choisir pour la proximité de la mer et du village : la plage est à 200 m, un distributeur à 660 m, le Fisherman’s Village à 2,23 km et l’aéroport à 5,77 km par la route (distances mesurées via Google Maps). Les villas de 2 ou 3 chambres ont chacune leur piscine privée, et c’est le ticket d’entrée le plus bas du quartier, à ฿7 700 000.',
         '<strong>Sur les hauteurs, vue mer.</strong> Palm Sea View (deux villas de 150 m²), Ocean 180 (une villa livrée de 221 m²) et Luxury Dream House Sea View (530 m² sur 1 411 m² de terrain) misent sur le panorama et l’intimité. Le Fisherman’s Village, la plage et le centre commercial Big C sont à environ huit minutes de Luxury Dream House ; l’aéroport est à environ quinze minutes (estimations du vendeur).',
-        '<strong>Régimes fonciers.</strong> Terra Mare est en bail foncier de 30 ans. Palm Sea View et Luxury Dream House proposent un bail de 30 ans avec option de rachat du terrain. Ocean 180 est vendue avec une société thaïlandaise. Ces montages sont différents : lisez notre guide sur le leasehold et faites valider le vôtre par un avocat indépendant.',
+        '<strong>Régimes fonciers.</strong> Palm Sea View et Luxury Dream House proposent un bail de 30 ans avec option de rachat du terrain. Ocean 180 est vendue avec une société thaïlandaise. Ces montages sont différents : lisez notre guide sur le leasehold et faites valider le vôtre par un avocat indépendant.',
       ],
       faqT: 'Questions fréquentes sur Bophut',
       faq: [
-        ['Combien coûte une villa à Bophut ?', 'Chez Koh Samui Estate, de ฿7 700 000 (villa de 2 chambres de Terra Mare, sur plan) à ฿29 900 000 (Luxury Dream House Sea View), avec Palm Sea View dès ฿12 900 000 et Ocean 180 à ฿18 900 000. Les prix s’entendent hors frais de transfert et taxes.'],
-        ['À quelle distance de l’aéroport se trouve Bophut ?', 'Terra Mare est à 5,77 km de l’aéroport par la route, mesurés via Google Maps. Depuis Palm Sea View, comptez environ dix-huit minutes, et environ quinze depuis Luxury Dream House : ces temps sont estimés par le promoteur ou le vendeur et peuvent varier selon la circulation.'],
-        ['Quelle villa à Bophut est disponible tout de suite ?', 'Ocean 180 est la seule villa déjà construite que nous proposons à Bophut : trois chambres, 221 m² habitables, vendue meublée avec une société thaïlandaise. Les trois autres biens sont des programmes sur plan.'],
-        ['Peut-on acheter en leasehold à Bophut ?', 'Oui : Terra Mare, Palm Sea View et Luxury Dream House sont proposées en bail foncier de 30 ans. Un étranger ne pouvant pas posséder directement un terrain en Thaïlande, c’est la voie la plus courante ; le bail doit être enregistré et validé avec un avocat indépendant.'],
+        ['Combien coûte une villa à Bophut ?', 'Chez Koh Samui Estate, de ฿12 900 000 (Palm Sea View, sur plan) à ฿29 900 000 (Luxury Dream House Sea View), avec Ocean 180 à ฿18 900 000. Les prix s’entendent hors frais de transfert et taxes.'],
+        ['À quelle distance de l’aéroport se trouve Bophut ?', 'Depuis Palm Sea View, comptez environ dix-huit minutes, et environ quinze depuis Luxury Dream House : ces temps sont estimés par le promoteur ou le vendeur et peuvent varier selon la circulation.'],
+        ['Quelle villa à Bophut est disponible tout de suite ?', 'Ocean 180 est la seule villa déjà construite que nous proposons à Bophut : trois chambres, 221 m² habitables, vendue meublée avec une société thaïlandaise. Les deux autres biens sont des programmes sur plan.'],
+        ['Peut-on acheter en leasehold à Bophut ?', 'Oui : Palm Sea View et Luxury Dream House sont proposées en bail foncier de 30 ans. Un étranger ne pouvant pas posséder directement un terrain en Thaïlande, c’est la voie la plus courante ; le bail doit être enregistré et validé avec un avocat indépendant.'],
       ],
       links: [['maenam', 'Villas à vendre à Maenam', 'La partie calme de la côte nord'], ['under', 'Villas à moins de 10 millions de bahts', 'Tous les biens sous ce budget'], ['over', 'Villas à plus de 10 millions de bahts', 'Villas clé en main et résidences d’exception'], ['guide-leasehold', 'Guide : le leasehold expliqué', 'Bail de 30 ans, enregistrement, renouvellement']],
     },
     en: {
       title: 'Villas for sale in Bophut, Koh Samui | Koh Samui Estate',
-      desc: 'Private pool villas for sale in Bophut, on the north coast of Koh Samui: Terra Mare, Palm Sea View, Luxury Dream House and Ocean 180. Prices, sizes, land tenure and status of each property.',
+      desc: 'Private pool villas for sale in Bophut, on the north coast of Koh Samui: Palm Sea View, Luxury Dream House Sea View and Ocean 180. Prices, sizes, land tenure and status of each property.',
       eyebrow: 'North coast · Koh Samui', h1: 'Villas for sale in Bophut',
-      sub: 'Four addresses in Bophut: from twelve villas 200 m from the beach to a 530 sqm residence in the hills.',
+      sub: 'Three addresses in the hills of Bophut, with sea views: from two 150 sqm villas to a 530 sqm residence.',
       h2: 'Bophut: the fishing village and the sea',
       intro: [
         'Bophut sits on the north coast of Koh Samui. It is known for its Fisherman’s Village, a former fishing village turned into a street of restaurants, galleries and a night market, and for its closeness to the airport: Bo Phut is one of the districts nearest to Koh Samui airport.',
-        'Our four properties fall into two settings. Terra Mare is close to the beach: 200 m from W Beach and 270 m from Bo Phut Beach. Palm Sea View, Luxury Dream House Sea View and Ocean 180 are in the hills, with a view over the sea.',
+        'Our three properties are in the hills, with a view over the sea: Palm Sea View, Luxury Dream House Sea View and Ocean 180. For an address closer to the beach and at more accessible prices, see Maenam.',
       ],
       cardsT: 'Properties for sale in Bophut',
-      tableT: 'Comparing the four properties', tableIntro: 'Sizes and starting prices supplied by the sellers, before transfer fees and taxes.',
-      textT: 'Beach or hills: how to choose',
+      tableT: 'Comparing the three properties', tableIntro: 'Sizes and starting prices supplied by the sellers, before transfer fees and taxes.',
+      textT: 'Hills and sea views: how to choose',
       text: [
-        '<strong>Close to the beach.</strong> Terra Mare is the programme for being near the sea and the village: the beach is 200 m away, a cash machine 660 m, the Fisherman’s Village 2.23 km and the airport 5.77 km by road (distances measured on Google Maps). The 2- and 3-bedroom villas each have a private pool, and this is the lowest entry price in the area, at ฿7,700,000.',
         '<strong>In the hills, with a sea view.</strong> Palm Sea View (two 150 sqm villas), Ocean 180 (a completed 221 sqm villa) and Luxury Dream House Sea View (530 sqm on 1,411 sqm of land) are built around the panorama and privacy. The Fisherman’s Village, the beach and the Big C shopping centre are about eight minutes from Luxury Dream House; the airport is about fifteen minutes away (seller’s estimates).',
-        '<strong>Land tenure.</strong> Terra Mare is on a 30-year land lease. Palm Sea View and Luxury Dream House offer a 30-year lease with an option to buy the land. Ocean 180 is sold with a Thai company. These structures differ: read our leasehold guide and have yours reviewed by an independent lawyer.',
+        '<strong>Land tenure.</strong> Palm Sea View and Luxury Dream House offer a 30-year lease with an option to buy the land. Ocean 180 is sold with a Thai company. These structures differ: read our leasehold guide and have yours reviewed by an independent lawyer.',
       ],
       faqT: 'Frequently asked questions about Bophut',
       faq: [
-        ['How much does a villa cost in Bophut?', 'At Koh Samui Estate, from ฿7,700,000 (the 2-bedroom villa at Terra Mare, off-plan) to ฿29,900,000 (Luxury Dream House Sea View), with Palm Sea View from ฿12,900,000 and Ocean 180 at ฿18,900,000. Prices exclude transfer fees and taxes.'],
-        ['How far is Bophut from the airport?', 'Terra Mare is 5.77 km from the airport by road, measured on Google Maps. From Palm Sea View allow about eighteen minutes, and about fifteen from Luxury Dream House: these times are estimated by the developer or seller and may vary with traffic.'],
-        ['Which villa in Bophut is available right now?', 'Ocean 180 is the only completed villa we offer in Bophut: three bedrooms, 221 sqm of living space, sold furnished with a Thai company. The other three properties are off-plan programmes.'],
-        ['Can I buy leasehold in Bophut?', 'Yes: Terra Mare, Palm Sea View and Luxury Dream House are offered on a 30-year land lease. Since a foreigner cannot directly own land in Thailand, this is the most common route; the lease must be registered and reviewed with an independent lawyer.'],
+        ['How much does a villa cost in Bophut?', 'At Koh Samui Estate, from ฿12,900,000 (Palm Sea View, off-plan) to ฿29,900,000 (Luxury Dream House Sea View), with Ocean 180 at ฿18,900,000. Prices exclude transfer fees and taxes.'],
+        ['How far is Bophut from the airport?', 'From Palm Sea View allow about eighteen minutes, and about fifteen from Luxury Dream House: these times are estimated by the developer or seller and may vary with traffic.'],
+        ['Which villa in Bophut is available right now?', 'Ocean 180 is the only completed villa we offer in Bophut: three bedrooms, 221 sqm of living space, sold furnished with a Thai company. The other two properties are off-plan programmes.'],
+        ['Can I buy leasehold in Bophut?', 'Yes: Palm Sea View and Luxury Dream House are offered on a 30-year land lease. Since a foreigner cannot directly own land in Thailand, this is the most common route; the lease must be registered and reviewed with an independent lawyer.'],
       ],
       links: [['maenam', 'Villas for sale in Maenam', 'The quiet part of the north coast'], ['under', 'Villas under 10 million baht', 'Every property under this budget'], ['over', 'Villas over 10 million baht', 'Turnkey villas and exceptional residences'], ['guide-leasehold', 'Guide: leasehold explained', '30-year lease, registration, renewal']],
     },
@@ -300,25 +298,26 @@ const CONTENT = {
   maenam: {
     fr: {
       title: 'Villas à vendre à Maenam, Koh Samui | Koh Samui Estate',
-      desc: 'Villas avec piscine à vendre à Maenam et Ban Tai, côte nord de Koh Samui : Baan Lyla, Villa Sea View, Villa Lilouana et Hidden Jungle. Prix, surfaces et statut de chaque bien.',
+      desc: 'Villas avec piscine à vendre à Maenam et Ban Tai, côte nord de Koh Samui : Kalaya Residence, Baan Lyla, Villa Sea View, Villa Lilouana et Hidden Jungle. Prix, surfaces et statut de chaque bien.',
       eyebrow: 'Côte nord · Koh Samui', h1: 'Villas à vendre à Maenam',
-      sub: 'Quatre adresses à Maenam et Ban Tai, la face tranquille de la côte nord.',
+      sub: 'Cinq adresses à Maenam et Ban Tai, la face tranquille de la côte nord.',
       h2: 'Maenam : le charme balnéaire sans la sur-fréquentation',
       intro: [
         'Maenam (aussi écrit Mae Nam) est la face tranquille de la côte nord de Koh Samui : une plage d’environ quatre kilomètres bordée de cocotiers, une eau calme et chaude, et une vie de village rythmée par la Walking Street, qui s’anime en marché nocturne le jeudi soir. Ban Tai, plus résidentiel encore, fait partie du même secteur.',
         'On y trouve des biens sensiblement plus accessibles que sur les côtes est et sud de l’île, avec l’aéroport à environ vingt minutes et Maenam Pier, d’où la compagnie Lomprayah rejoint Koh Phangan et Koh Tao. Cette page regroupe les biens à vendre ; pour l’analyse du quartier côté investisseur, voir notre guide sur Maenam.',
       ],
       cardsT: 'Les biens à vendre à Maenam',
-      tableT: 'Comparer les quatre biens', tableIntro: 'Surfaces et prix de départ communiqués par les vendeurs, hors frais de transfert et taxes.',
+      tableT: 'Comparer les cinq biens', tableIntro: 'Surfaces et prix de départ communiqués par les vendeurs, hors frais de transfert et taxes.',
       textT: 'Sur plan ou clé en main',
       text: [
+        '<strong>Kalaya Residence</strong> réunit dix villas privées avec piscine à Mae Nam, à 400 m de la plage et de l’embarcadère de Lomprayah : trois villas de 2 chambres dès ฿7 700 000 et sept villas de 3 chambres dès ฿9 300 000, sur des parcelles de 334 à 593 m². Le loyer du terrain est fixé par parcelle, avec une hausse de 5 % tous les 3 ans, et un plan interactif indique la disponibilité de chaque villa.',
         '<strong>Baan Lyla</strong> (Soi 1 de Mae Nam, moins de 2 km de la route principale) propose neuf villas de plain-pied avec piscine privée de 7 × 3,5 m, à partir de ฿7 900 000 en 2 chambres et ฿8 900 000 en 3 chambres. La plage, la Walking Street et les commerces sont à environ cinq minutes en voiture, le Fisherman’s Village de Bophut à dix, l’aéroport à vingt.',
         '<strong>Villa Sea View</strong> réunit quatre villas de trois chambres dans une palmeraie de Ban Tai, à partir de ฿8 900 000, avec piscine à débordement de 4 × 8 m. Plusieurs parcelles sont déjà vendues : les disponibilités sont à confirmer. La plage et les commerces sont à environ cinq minutes, le Fisherman’s Village et un hôpital international à quinze.',
         '<strong>Villa Lilouana</strong> est la villa clé en main du secteur : trois chambres, 150 m² habitables, piscine à débordement de 8 × 3 m, à 100 m du golf de Santiburi, à ฿11 900 000 avec une société thaïlandaise. <strong>Hidden Jungle</strong> (dix-sept villas sur plan dès ฿4 890 000, près de la cascade Tan Rua) se réserve sur un plan interactif qui indique la disponibilité de chaque villa.',
       ],
       faqT: 'Questions fréquentes sur Maenam',
       faq: [
-        ['Combien coûte une villa à Maenam ?', 'Chez Koh Samui Estate, de ฿7 900 000 (villa de 2 chambres de Baan Lyla, sur plan) à ฿11 900 000 (Villa Lilouana, clé en main), avec Villa Sea View dès ฿8 900 000. Hidden Jungle, sur plan, démarre dès ฿4 890 000. Les prix s’entendent hors frais de transfert et taxes.'],
+        ['Combien coûte une villa à Maenam ?', 'Chez Koh Samui Estate, de ฿7 700 000 (villa de 2 chambres de Kalaya Residence, sur plan) à ฿11 900 000 (Villa Lilouana, clé en main), avec Baan Lyla dès ฿7 900 000 et Villa Sea View dès ฿8 900 000. Hidden Jungle, sur plan, démarre dès ฿4 890 000. Les prix s’entendent hors frais de transfert et taxes.'],
         ['Maenam ou Bophut : lequel choisir ?', 'Maenam offre une plage de quatre kilomètres, une vie de village et des prix sensiblement plus accessibles ; Bophut, plus animée, est plus proche de l’aéroport et du Fisherman’s Village. Les deux sont sur la côte nord, à une quinzaine de minutes l’une de l’autre.'],
         ['À quelle distance de l’aéroport se trouve Maenam ?', 'À environ vingt minutes en voiture depuis le secteur de Maenam et de Ban Tai (temps indicatifs, à confirmer selon l’emplacement exact).'],
         ['Peut-on rejoindre Koh Phangan et Koh Tao depuis Maenam ?', 'Oui, depuis Maenam Pier, d’où part la compagnie Lomprayah.'],
@@ -328,25 +327,26 @@ const CONTENT = {
     },
     en: {
       title: 'Villas for sale in Maenam, Koh Samui | Koh Samui Estate',
-      desc: 'Private pool villas for sale in Maenam and Ban Tai, on the north coast of Koh Samui: Baan Lyla, Villa Sea View, Villa Lilouana and Hidden Jungle. Prices, sizes and status of each property.',
+      desc: 'Private pool villas for sale in Maenam and Ban Tai, on the north coast of Koh Samui: Kalaya Residence, Baan Lyla, Villa Sea View, Villa Lilouana and Hidden Jungle. Prices, sizes and status of each property.',
       eyebrow: 'North coast · Koh Samui', h1: 'Villas for sale in Maenam',
-      sub: 'Four addresses in Maenam and Ban Tai, the quiet side of the north coast.',
+      sub: 'Five addresses in Maenam and Ban Tai, the quiet side of the north coast.',
       h2: 'Maenam: seaside charm without the crowds',
       intro: [
         'Maenam (also written Mae Nam) is the quiet side of Koh Samui’s north coast: a beach of about four kilometres lined with coconut palms, calm warm water, and village life centred on the Walking Street, which turns into a night market on Thursday evenings. Ban Tai, even more residential, is part of the same area.',
         'Properties here are noticeably more affordable than on the east and south coasts of the island, with the airport about twenty minutes away and Maenam Pier, from where Lomprayah serves Koh Phangan and Koh Tao. This page groups the properties for sale; for the investor view of the area, see our Maenam guide.',
       ],
       cardsT: 'Properties for sale in Maenam',
-      tableT: 'Comparing the four properties', tableIntro: 'Sizes and starting prices supplied by the sellers, before transfer fees and taxes.',
+      tableT: 'Comparing the five properties', tableIntro: 'Sizes and starting prices supplied by the sellers, before transfer fees and taxes.',
       textT: 'Off-plan or turnkey',
       text: [
+        '<strong>Kalaya Residence</strong> brings together ten private pool villas in Mae Nam, 400 m from the beach and Lomprayah pier: three 2-bedroom villas from ฿7,700,000 and seven 3-bedroom villas from ฿9,300,000, on plots of 334 to 593 sqm. The land lease is set per plot, with a 5% increase every 3 years, and an interactive plan shows each villa’s availability.',
         '<strong>Baan Lyla</strong> (Soi 1 of Mae Nam, under 2 km from the main road) offers nine single-storey villas with a private 7 × 3.5 m pool, from ฿7,900,000 in 2 bedrooms and ฿8,900,000 in 3 bedrooms. The beach, the Walking Street and the shops are about five minutes by car, Bophut’s Fisherman’s Village ten, the airport twenty.',
         '<strong>Villa Sea View</strong> brings together four three-bedroom villas in a coconut grove in Ban Tai, from ฿8,900,000, with a 4 × 8 m infinity pool. Several plots are already sold: availability is to be confirmed. The beach and shops are about five minutes away, the Fisherman’s Village and an international hospital fifteen.',
         '<strong>Villa Lilouana</strong> is the turnkey villa of the area: three bedrooms, 150 sqm of living space, an 8 × 3 m infinity pool, 100 m from Santiburi golf course, at ฿11,900,000 with a Thai company. <strong>Hidden Jungle</strong> (seventeen off-plan villas from ฿4,890,000, near the Tan Rua waterfall) is reserved on an interactive plan showing each villa’s availability.',
       ],
       faqT: 'Frequently asked questions about Maenam',
       faq: [
-        ['How much does a villa cost in Maenam?', 'At Koh Samui Estate, from ฿7,900,000 (the 2-bedroom villa at Baan Lyla, off-plan) to ฿11,900,000 (Villa Lilouana, turnkey), with Villa Sea View from ฿8,900,000. Hidden Jungle, off-plan, starts from ฿4,890,000. Prices exclude transfer fees and taxes.'],
+        ['How much does a villa cost in Maenam?', 'At Koh Samui Estate, from ฿7,700,000 (the 2-bedroom villa at Kalaya Residence, off-plan) to ฿11,900,000 (Villa Lilouana, turnkey), with Baan Lyla from ฿7,900,000 and Villa Sea View from ฿8,900,000. Hidden Jungle, off-plan, starts from ฿4,890,000. Prices exclude transfer fees and taxes.'],
         ['Maenam or Bophut: which should I choose?', 'Maenam offers a four-kilometre beach, village life and noticeably more accessible prices; Bophut, livelier, is closer to the airport and the Fisherman’s Village. Both are on the north coast, about fifteen minutes apart.'],
         ['How far is Maenam from the airport?', 'About twenty minutes by car from the Maenam and Ban Tai area (indicative times, to be confirmed for the exact location).'],
         ['Can I get to Koh Phangan and Koh Tao from Maenam?', 'Yes, from Maenam Pier, where Lomprayah operates.'],
@@ -358,26 +358,26 @@ const CONTENT = {
   under: {
     fr: {
       title: 'Villa à Koh Samui à moins de 10 millions de bahts | Koh Samui Estate',
-      desc: 'Villas avec piscine à vendre à Koh Samui pour moins de 10 millions de bahts : Eden Tropical, Hidden Jungle, Terra Mare, Baan Lyla, Villa Sea View et Tropical Golf. Prix, surfaces et statut.',
+      desc: 'Villas avec piscine à vendre à Koh Samui pour moins de 10 millions de bahts : Eden Tropical, Hidden Jungle, Kalaya Residence, Baan Lyla, Villa Sea View et Tropical Golf. Prix, surfaces et statut.',
       eyebrow: 'Budget · jusqu’à ฿10 M', h1: 'Villas à Koh Samui à moins de 10 millions de bahts',
       sub: 'Sept biens à partir de ฿3 600 000, du studio-villa meublé à la villa de trois chambres.',
       h2: 'Ce qu’on peut acheter sous 10 millions de bahts',
       intro: [
-        'Avec moins de ฿10 000 000, Koh Samui Estate propose trois familles de biens : des studios-villas meublés à Lipa Noi (Eden Tropical, dès ฿3 600 000), des villas neuves de deux ou trois chambres à Bophut et Maenam (Terra Mare, Baan Lyla, Villa Sea View, de ฿7 700 000 à ฿9 900 000) et deux villas clé en main, meublées et équipées (Tropical Golf, ฿7 900 000).',
+        'Avec moins de ฿10 000 000, Koh Samui Estate propose trois familles de biens : des studios-villas meublés à Lipa Noi (Eden Tropical, dès ฿3 600 000), des villas neuves de deux ou trois chambres à Maenam (Kalaya Residence, Baan Lyla, Villa Sea View, de ฿7 700 000 à ฿9 900 000) et deux villas clé en main, meublées et équipées (Tropical Golf, ฿7 900 000).',
         'Hidden Jungle, sur plan dès ฿4 890 000, est le programme sur plan le plus abordable. Tous les prix sont des prix de départ hors frais de transfert et taxes ; le statut de chaque bien est indiqué sur sa carte.',
       ],
       cardsT: 'Les biens à moins de 10 millions de bahts',
       tableT: 'Du moins cher au plus cher', tableIntro: 'Prix de départ communiqués par les vendeurs, hors frais de transfert et taxes.',
       textT: 'Ce que le prix ne dit pas',
       text: [
-        '<strong>Le bail et ses redevances.</strong> Sous ce budget, les biens sont en bail foncier de 30 ans, et les conditions du loyer du terrain diffèrent d’un programme à l’autre. À Terra Mare, il est de ฿8 250 par mois (2 chambres) ou ฿8 500 (3 chambres) pendant trois ans, puis majoré de 5 % tous les 3 ans. À Baan Lyla, il est payé jusqu’en juin 2029 et inclus dans le prix, puis mensuel (environ ฿8 600 à ฿10 700) avec une hausse de 5 % tous les 5 ans. À Eden Tropical, la redevance est de ฿25 000 à ฿30 000 par an, révisée de 3 % tous les 3 ans.',
+        '<strong>Le bail et ses redevances.</strong> Sous ce budget, les biens sont en bail foncier de 30 ans, et les conditions du loyer du terrain diffèrent d’un programme à l’autre. À Kalaya Residence, il est fixé par parcelle, de ฿7 640 à ฿11 860 par mois, puis majoré de 5 % tous les 3 ans. À Baan Lyla, il est payé jusqu’en juin 2029 et inclus dans le prix, puis mensuel (environ ฿8 600 à ฿10 700) avec une hausse de 5 % tous les 5 ans. À Eden Tropical, la redevance est de ฿25 000 à ฿30 000 par an, révisée de 3 % tous les 3 ans.',
         '<strong>Meublé ou non.</strong> Eden Tropical et les villas Tropical Golf sont vendues meublées et équipées. Baan Lyla est vendue non meublée, avec cuisine aménagée et dressings ; le mobilier de Villa Sea View est à prévoir séparément.',
         '<strong>Les frais en plus du prix.</strong> Frais de transfert et taxes sont chiffrés séparément. Notre guide sur l’achat par un étranger détaille les étapes et les coûts, et le guide sur le rendement donne des repères de revenu locatif, sans garantie de résultat.',
       ],
       faqT: 'Questions fréquentes sur le budget',
       faq: [
         ['Quelle est la villa la moins chère de Koh Samui Estate ?', 'Eden Tropical, à Lipa Noi : la villa d’une chambre (43 m² intérieurs) est proposée dès ฿3 600 000, livrée meublée, avec une piscine privée. Le programme est en construction. Hidden Jungle propose, sur plan, une villa de 2 chambres dès ฿4 890 000.'],
-        ['Peut-on acheter une villa de trois chambres sous 10 millions de bahts ?', 'Oui : la villa de 3 chambres de Baan Lyla est proposée dès ฿8 900 000 (Maenam), celle de Terra Mare dès ฿9 300 000 (Bophut), et Villa Sea View dès ฿8 900 000 (disponibilités à confirmer). Les prix s’entendent hors frais de transfert et taxes.'],
+        ['Peut-on acheter une villa de trois chambres sous 10 millions de bahts ?', 'Oui : la villa de 3 chambres de Baan Lyla est proposée dès ฿8 900 000 (Maenam), celle de Kalaya Residence dès ฿9 300 000 (Maenam), et Villa Sea View dès ฿8 900 000 (disponibilités à confirmer). Les prix s’entendent hors frais de transfert et taxes.'],
         ['Existe-t-il une villa déjà louée dans cette gamme ?', 'La villa 2 de Tropical Golf est louée ฿80 000 par mois, pour un prix de ฿7 900 000. Le rendement réel dépend des charges et de l’occupation : voir notre guide sur le rendement locatif.'],
         ['Les prix incluent-ils les frais de transfert et les taxes ?', 'Non. Les prix sont des prix de départ ; les frais de transfert et les taxes sont chiffrés séparément.'],
       ],
@@ -385,26 +385,26 @@ const CONTENT = {
     },
     en: {
       title: 'Koh Samui villas under 10 million baht | Koh Samui Estate',
-      desc: 'Private pool villas for sale in Koh Samui under 10 million baht: Eden Tropical, Hidden Jungle, Terra Mare, Baan Lyla, Villa Sea View and Tropical Golf. Prices, sizes and status.',
+      desc: 'Private pool villas for sale in Koh Samui under 10 million baht: Eden Tropical, Hidden Jungle, Kalaya Residence, Baan Lyla, Villa Sea View and Tropical Golf. Prices, sizes and status.',
       eyebrow: 'Budget · up to ฿10 M', h1: 'Koh Samui villas under 10 million baht',
       sub: 'Seven properties from ฿3,600,000, from a furnished studio-villa to a three-bedroom villa.',
       h2: 'What you can buy under 10 million baht',
       intro: [
-        'With less than ฿10,000,000, Koh Samui Estate offers three kinds of property: furnished studio-villas in Lipa Noi (Eden Tropical, from ฿3,600,000), new two- and three-bedroom villas in Bophut and Maenam (Terra Mare, Baan Lyla, Villa Sea View, from ฿7,700,000 to ฿9,900,000) and two turnkey, furnished and equipped villas (Tropical Golf, ฿7,900,000).',
+        'With less than ฿10,000,000, Koh Samui Estate offers three kinds of property: furnished studio-villas in Lipa Noi (Eden Tropical, from ฿3,600,000), new two- and three-bedroom villas in Maenam (Kalaya Residence, Baan Lyla, Villa Sea View, from ฿7,700,000 to ฿9,900,000) and two turnkey, furnished and equipped villas (Tropical Golf, ฿7,900,000).',
         'Hidden Jungle, off-plan from ฿4,890,000, is the most affordable off-plan programme. All prices are starting prices before transfer fees and taxes; each card shows the property’s status.',
       ],
       cardsT: 'Properties under 10 million baht',
       tableT: 'From lowest to highest price', tableIntro: 'Starting prices supplied by the sellers, before transfer fees and taxes.',
       textT: 'What the price does not tell you',
       text: [
-        '<strong>The lease and its ground rent.</strong> Under this budget, properties are on a 30-year land lease, and the ground-rent terms differ from one programme to the next. At Terra Mare it is ฿8,250 per month (2-bed) or ฿8,500 (3-bed) for three years, then raised by 5% every 3 years. At Baan Lyla it is paid up to June 2029 and included in the price, then monthly (about ฿8,600 to ฿10,700) with a 5% increase every 5 years. At Eden Tropical the ground fee is ฿25,000 to ฿30,000 per year, revised by 3% every 3 years.',
+        '<strong>The lease and its ground rent.</strong> Under this budget, properties are on a 30-year land lease, and the ground-rent terms differ from one programme to the next. At Kalaya Residence it is set per plot, from ฿7,640 to ฿11,860 per month, then raised by 5% every 3 years. At Baan Lyla it is paid up to June 2029 and included in the price, then monthly (about ฿8,600 to ฿10,700) with a 5% increase every 5 years. At Eden Tropical the ground fee is ฿25,000 to ฿30,000 per year, revised by 3% every 3 years.',
         '<strong>Furnished or not.</strong> Eden Tropical and the Tropical Golf villas are sold furnished and equipped. Baan Lyla is sold unfurnished, with a fitted kitchen and wardrobes; Villa Sea View furniture is to be arranged separately.',
         '<strong>Costs on top of the price.</strong> Transfer fees and taxes are quoted separately. Our guide to buying as a foreigner details the steps and costs, and the rental yield guide gives income benchmarks, with no guarantee of results.',
       ],
       faqT: 'Frequently asked questions about this budget',
       faq: [
         ['What is the cheapest villa at Koh Samui Estate?', 'Eden Tropical, in Lipa Noi: the one-bedroom villa (43 sqm interior) is offered from ฿3,600,000, delivered furnished, with a private pool. The programme is under construction. Hidden Jungle offers, off-plan, a 2-bedroom villa from ฿4,890,000.'],
-        ['Can I buy a three-bedroom villa under 10 million baht?', 'Yes: the 3-bedroom villa at Baan Lyla is offered from ฿8,900,000 (Maenam), the one at Terra Mare from ฿9,300,000 (Bophut), and Villa Sea View from ฿8,900,000 (availability to be confirmed). Prices exclude transfer fees and taxes.'],
+        ['Can I buy a three-bedroom villa under 10 million baht?', 'Yes: the 3-bedroom villa at Baan Lyla is offered from ฿8,900,000 (Maenam), the one at Kalaya Residence from ฿9,300,000 (Maenam), and Villa Sea View from ฿8,900,000 (availability to be confirmed). Prices exclude transfer fees and taxes.'],
         ['Is there an already rented villa in this range?', 'Tropical Golf Villa 2 is rented at ฿80,000 per month, for a price of ฿7,900,000. The actual yield depends on costs and occupancy: see our rental yield guide.'],
         ['Do prices include transfer fees and taxes?', 'No. Prices are starting prices; transfer fees and taxes are quoted separately.'],
       ],
@@ -607,7 +607,7 @@ ${body}
 ${footer}
 
 <script src="/js/cms.js?v=20261218"></script>
-<script src="/js/site.js?v=20261220"></script>
+<script src="/js/site.js?v=20261222"></script>
 ${pid !== 'hub' && ids.some((id) => CATALOG[id].lots) ? `<script src="/js/landing-avail.js?v=20261218" defer></script>\n` : ''}</body>
 </html>
 `;
@@ -674,8 +674,8 @@ function updateLlms() {
   s = s.replace(/\n?<!-- landings:start -->[\s\S]*?<!-- landings:end -->\n?/, '\n');
   const lines = ['## Buying guides by area and budget', '',
     `- [Buy a villa in Koh Samui: by area and budget](${SITE}${U('hub', 'en')}): all twelve properties in one place, with prices and status.`,
-    `- [Villas for sale in Bophut](${SITE}${U('bophut', 'en')}): Terra Mare, Palm Sea View, Luxury Dream House Sea View, Ocean 180.`,
-    `- [Villas for sale in Maenam](${SITE}${U('maenam', 'en')}): Baan Lyla, Villa Sea View, Villa Lilouana, Hidden Jungle (off-plan).`,
+    `- [Villas for sale in Bophut](${SITE}${U('bophut', 'en')}): Palm Sea View, Luxury Dream House Sea View, Ocean 180.`,
+    `- [Villas for sale in Maenam](${SITE}${U('maenam', 'en')}): Kalaya Residence, Baan Lyla, Villa Sea View, Villa Lilouana, Hidden Jungle.`,
     `- [Koh Samui villas under 10 million baht](${SITE}${U('under', 'en')}): from THB 3.6 M, seven properties.`,
     `- [Koh Samui villas over 10 million baht](${SITE}${U('over', 'en')}): from THB 11.9 M to THB 129 M, five properties.`];
   s = s.replace(/\s*$/, '\n') + `\n<!-- landings:start -->\n${lines.join('\n')}\n<!-- landings:end -->\n`;

@@ -1,0 +1,551 @@
+<!doctype html><html lang="fr" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, follow">
+<title>Plan des villas Kalaya Residence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+  :root{
+    --paper:#F4F0E7; --surface:#FBF8F2; --surface-2:#E5DDCE;
+    --ink:#252824; --ink-soft:#4A5142; --line:rgba(37,40,36,.14); --line-soft:rgba(37,40,36,.08);
+    --teal:#33544C; --teal-deep:#22392F;
+    --avail:#6E9488; --avail-tint:rgba(110,148,136,.26); --avail-strong:rgba(110,148,136,.9);
+    --reserved:#A87E48; --reserved-tint:rgba(168,126,72,.30); --reserved-strong:rgba(168,126,72,.95);
+    --sold:#9C5A3C; --sold-tint:rgba(156,90,60,.34); --sold-strong:rgba(156,90,60,.95);
+    --shadow:0 1px 2px rgba(37,40,36,.06),0 6px 20px rgba(37,40,36,.08);
+    --radius:8px;
+    --maxw:1180px;
+  }
+  :root:not([data-theme="light"]){
+    @media (prefers-color-scheme: dark){
+      --paper:#1E1A15; --surface:#28231C; --surface-2:#221E18;
+      --ink:#EEE6D6; --ink-soft:#B4A791; --line:#453C2F; --line-soft:#332C22;
+      --teal:#63B6A9; --teal-deep:#8FCEC3;
+      --avail:#6FB98A; --reserved:#DBA748; --sold:#CE7359;
+      --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35);
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#1E1A15; --surface:#28231C; --surface-2:#221E18;
+    --ink:#EEE6D6; --ink-soft:#B4A791; --line:#453C2F; --line-soft:#332C22;
+    --teal:#63B6A9; --teal-deep:#8FCEC3;
+    --avail:#6FB98A; --reserved:#DBA748; --sold:#CE7359;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  body{background:var(--paper);color:var(--ink);
+    font-family:"Instrument Sans",ui-sans-serif,system-ui,sans-serif;
+    line-height:1.5;-webkit-font-smoothing:antialiased;margin:0;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:20px 18px 56px;}
+  .disp{font-family:"Fraunces",Georgia,serif;}
+  .eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-soft);font-weight:600;}
+  a{color:var(--teal-deep)}
+
+  header.top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px;
+    padding-block:14px 20px;border-bottom:1px solid var(--line);}
+  .brand h1{font-family:"Fraunces",serif;font-weight:600;font-size:clamp(26px,4.5vw,40px);
+    letter-spacing:.02em;margin:2px 0 2px;line-height:1;text-wrap:balance;}
+  .brand .sub{color:var(--ink-soft);font-size:14px;letter-spacing:.02em;}
+  .facts{display:flex;flex-wrap:wrap;gap:8px 10px;max-width:440px;justify-content:flex-end;}
+  .fact{background:var(--surface);border:1px solid var(--line);border-radius:999px;
+    padding:6px 12px;font-size:12.5px;color:var(--ink);white-space:nowrap;box-shadow:var(--shadow);}
+  .fact b{color:var(--teal-deep);font-weight:600}
+
+  .toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:18px 0 12px;}
+  .filters{display:flex;flex-wrap:wrap;gap:7px;}
+  .seg{display:inline-flex;background:var(--surface-2);border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px}
+  .seg button{font:inherit;font-size:13px;border:0;background:transparent;color:var(--ink-soft);
+    padding:6px 13px;border-radius:999px;cursor:pointer;display:flex;align-items:center;gap:7px;transition:.15s}
+  .seg button:hover{color:var(--ink)}
+  .seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow);font-weight:600}
+  .dot{width:9px;height:9px;border-radius:50%;flex:none;box-shadow:0 0 0 1px rgba(0,0,0,.08) inset}
+  .dot.available{background:var(--avail)} .dot.reserved{background:var(--reserved)} .dot.sold{background:var(--sold)}
+  .lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+  .lang button{font:inherit;font-size:12px;font-weight:600;border:0;background:var(--surface-2);color:var(--ink-soft);padding:7px 12px;cursor:pointer}
+  .lang button[aria-pressed="true"]{background:var(--teal);color:#fff}
+
+  .grid{display:grid;grid-template-columns:1fr 320px;gap:20px;align-items:start;margin-top:6px}
+  @media(max-width:860px){.grid{grid-template-columns:1fr}}
+
+  .planwrap{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:12px;box-shadow:var(--shadow);}
+  .stage{position:relative;width:100%;aspect-ratio:896/1142;border-radius:8px;overflow:hidden;
+    background:#F3EEE2 url("/images/kalaya-residence/masterplan-lots.jpg") center/100% 100% no-repeat;}
+  .lot{position:absolute;border-radius:5px;cursor:pointer;padding:0;border:1.5px solid transparent;
+    background:transparent;transition:background .15s,border-color .15s,box-shadow .15s,opacity .2s;
+    display:flex;align-items:center;justify-content:center;}
+  .lot .chip{font-family:"Instrument Sans",sans-serif;font-weight:600;color:#fff;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;
+    border-radius:8px;padding:5px 9px;font-size:clamp(11px,1.3vw,16px);
+    box-shadow:0 1px 3px rgba(0,0,0,.35);text-shadow:0 1px 1px rgba(0,0,0,.25);gap:2px}
+  .lot .chip .bd{font-size:.6em;font-weight:600;opacity:.95;letter-spacing:.03em;text-transform:uppercase}
+  .lot.available{background:var(--avail-tint);border-color:var(--avail-strong)}
+  .lot.available .chip{background:var(--avail)}
+  .lot.reserved{background:var(--reserved-tint);border-style:dashed;border-color:var(--reserved-strong)}
+  .lot.reserved .chip{background:var(--reserved)}
+  .lot.sold{border-color:var(--sold-strong);
+    background:var(--sold-tint) repeating-linear-gradient(135deg,transparent 0 6px,rgba(174,84,61,.16) 6px 12px)}
+  .lot.sold .chip{background:var(--sold)}
+  .lot:hover,.lot:focus-visible{outline:none;box-shadow:0 0 0 2px var(--paper),0 0 0 4px var(--teal);z-index:5}
+  .lot.sel{box-shadow:0 0 0 3px var(--paper),0 0 0 6px var(--teal-deep);z-index:6;animation:pulse 1.6s ease-out 1}
+  .lot.dim{opacity:.16;filter:saturate(.4)}
+  .lot.available:hover{background:var(--avail-strong)}
+  .lot.reserved:hover{background:var(--reserved-strong)}
+  @keyframes pulse{0%{box-shadow:0 0 0 3px var(--paper),0 0 0 6px var(--teal-deep)}50%{box-shadow:0 0 0 3px var(--paper),0 0 0 11px var(--teal-deep)}100%{box-shadow:0 0 0 3px var(--paper),0 0 0 6px var(--teal-deep)}}
+
+  .panel{display:flex;flex-direction:column;gap:14px;position:sticky;top:14px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+  .counts{display:grid;grid-template-columns:1fr 1fr 1fr;text-align:center;overflow:hidden}
+  .counts div{padding:13px 6px;border-right:1px solid var(--line-soft)}
+  .counts div:last-child{border-right:0}
+  .counts .n{font-family:"Fraunces",serif;font-size:26px;font-weight:600;line-height:1;font-variant-numeric:tabular-nums}
+  .counts .l{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-top:5px;display:flex;align-items:center;justify-content:center;gap:5px}
+  .counts .available .n{color:var(--avail)} .counts .reserved .n{color:var(--reserved)} .counts .sold .n{color:var(--sold)}
+
+  .detail{padding:16px}
+  .detail .ph{color:var(--ink-soft);font-size:14px;text-align:center;padding:22px 8px}
+  .detail h3{font-family:"Fraunces",serif;font-size:20px;margin:0;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .detail .subname{color:var(--ink-soft);font-size:13px;margin-top:2px}
+  .badge{font-size:11.5px;font-weight:600;padding:4px 10px;border-radius:999px;color:#fff;letter-spacing:.02em}
+  .badge.available{background:var(--avail)} .badge.reserved{background:var(--reserved)} .badge.sold{background:var(--sold)}
+  .rows{margin-top:14px;display:flex;flex-direction:column;gap:0}
+  .row{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line-soft);font-size:13.5px}
+  .row:last-child{border-bottom:0}
+  .row .k{color:var(--ink-soft)} .row .v{font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
+  .cta-link{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-size:13.5px;font-weight:600;color:var(--teal-deep);text-decoration:none}
+  .cta-link:hover{text-decoration:underline}
+
+  .legend{padding:13px 16px;font-size:12.5px;color:var(--ink-soft);display:flex;flex-direction:column;gap:8px}
+  .legend .li{display:flex;align-items:center;gap:9px}
+  .legend .sw{width:26px;height:16px;border-radius:4px;flex:none;border:1.5px solid}
+  .sw.available{background:var(--avail-tint);border-color:var(--avail)}
+  .sw.reserved{background:var(--reserved-tint);border-style:dashed;border-color:var(--reserved)}
+  .sw.sold{border-color:var(--sold);background:var(--sold-tint) repeating-linear-gradient(135deg,transparent 0 4px,rgba(174,84,61,.18) 4px 8px)}
+
+  .inv{margin-top:24px}
+  .inv h2{font-family:"Fraunces",serif;font-weight:600;font-size:20px;margin:0 0 12px}
+  .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);box-shadow:var(--shadow)}
+  table{border-collapse:collapse;width:100%;min-width:640px;font-size:14px}
+  th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line-soft);white-space:nowrap}
+  thead th{font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-soft);font-weight:600;background:var(--surface-2)}
+  tbody tr{cursor:pointer;transition:background .12s}
+  tbody tr:hover{background:var(--surface-2)}
+  tbody tr.sel{background:var(--surface-2);box-shadow:inset 3px 0 0 var(--teal)}
+  tbody tr:last-child td{border-bottom:0}
+  td .num{font-family:"Fraunces",serif;font-weight:600;font-size:16px}
+  .pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600}
+  .pill .dot{width:8px;height:8px}
+  td.right{text-align:right;font-variant-numeric:tabular-nums}
+
+  .foot{margin-top:26px;padding-top:16px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;
+    gap:14px 22px;align-items:center;justify-content:space-between;color:var(--ink-soft);font-size:13px}
+  .foot .contact b{color:var(--ink)}
+  .ghost{font:inherit;font-size:12.5px;background:transparent;border:1px solid var(--line);color:var(--ink-soft);
+    padding:7px 13px;border-radius:999px;cursor:pointer;display:inline-flex;gap:7px;align-items:center}
+  .ghost:hover{color:var(--ink);border-color:var(--ink-soft)}
+  .ghost[aria-pressed="true"]{background:var(--teal);color:#fff;border-color:var(--teal)}
+  .manage{display:none;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px;padding:12px 14px;
+    background:var(--surface-2);border:1px dashed var(--line);border-radius:var(--radius);font-size:13px}
+  body.managing .manage{display:flex}
+  .manage label{color:var(--ink-soft)}
+  .manage select,.manage input{font:inherit;font-size:13px;padding:6px 9px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+  .manage .btn{font:inherit;font-size:13px;font-weight:600;background:var(--teal);color:#fff;border:0;padding:7px 14px;border-radius:8px;cursor:pointer}
+  .manage .btn.alt{background:transparent;color:var(--teal-deep);border:1px solid var(--teal)}
+  .hint{font-size:12px;color:var(--ink-soft);flex-basis:100%}
+  .toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(20px);opacity:0;
+    background:var(--ink);color:var(--paper);padding:10px 18px;border-radius:999px;font-size:13px;font-weight:500;
+    transition:.25s;pointer-events:none;z-index:50}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+  @media (prefers-reduced-motion: reduce){*{transition:none!important}.lot.sel{animation:none}}
+
+  /* --- Kalaya Residence : parcelles en SVG --- */
+  .stage{max-width:620px;margin:0 auto}
+  .stage svg{position:absolute;inset:0;width:100%;height:100%}
+  .zone{cursor:pointer;stroke-width:2.2;vector-effect:non-scaling-stroke;transition:fill .15s,stroke .15s,opacity .2s,stroke-width .15s}
+  .zone.available{fill:var(--avail-tint);stroke:var(--avail-strong)}
+  .zone.reserved{fill:var(--reserved-tint);stroke:var(--reserved-strong);stroke-dasharray:7 5}
+  .zone.sold{fill:url(#hatch);stroke:var(--sold-strong)}
+  .zone:hover{stroke-width:3.6}
+  .zone.available:hover{fill:rgba(110,148,136,.5)}
+  .zone.reserved:hover{fill:rgba(168,126,72,.5)}
+  .zone.sel{stroke:var(--teal-deep);stroke-width:4.2}
+  .zone.dim{opacity:.14}
+  .chipbtn{position:absolute;transform:translate(-50%,-50%);border:0;cursor:pointer;color:#fff;font-family:"Instrument Sans",sans-serif;font-weight:600;
+    display:flex;flex-direction:column;align-items:center;line-height:1;border-radius:8px;padding:5px 9px;font-size:clamp(11px,1.5vw,16px);
+    box-shadow:0 1px 3px rgba(0,0,0,.4);gap:2px;transition:opacity .2s,box-shadow .15s}
+  .chipbtn .bd{font-size:.58em;font-weight:600;opacity:.95;letter-spacing:.03em;text-transform:uppercase}
+  .chipbtn.available{background:var(--avail)} .chipbtn.reserved{background:var(--reserved)} .chipbtn.sold{background:var(--sold)}
+  .chipbtn:focus-visible,.chipbtn.sel{outline:none;box-shadow:0 0 0 2px var(--paper),0 0 0 4px var(--teal-deep)}
+  .chipbtn.dim{opacity:.18}
+  .seg+.seg{margin-left:8px}
+  .thumb{display:block;margin-top:14px;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff}
+  .thumb img{display:block;width:100%;height:auto}
+  .thumbcap{font-size:11.5px;color:var(--ink-soft);margin-top:6px}
+  .planfoot{font-size:12px;color:var(--ink-soft);text-align:center;margin:10px 4px 2px}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <div class="eyebrow" data-i="loc">Mae Nam · Koh Samui, Thaïlande</div>
+      <h1>Kalaya Residence</h1>
+      <div class="sub" data-i="tagline">9 villas avec piscine — plan de disponibilité</div>
+    </div>
+    <div class="facts">
+      <span class="fact" data-i="f_lease">Bail 30 ans</span>
+      <span class="fact" data-i="f_pool">Piscine privée 7 × 3,5 m</span>
+      <span class="fact" data-i="f_price">Dès 7 900 000 THB</span>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <div class="filters">
+      <div class="seg" id="fStatus" role="group" aria-label="Statut">
+        <button data-f="all" aria-pressed="true" data-i="all">Toutes</button>
+        <button data-f="available" aria-pressed="false"><span class="dot available"></span><span data-i="s_available">Disponible</span></button>
+        <button data-f="reserved" aria-pressed="false"><span class="dot reserved"></span><span data-i="s_reserved">Réservé</span></button>
+        <button data-f="sold" aria-pressed="false"><span class="dot sold"></span><span data-i="s_sold">Vendu</span></button>
+      </div>
+      <div class="seg" id="fType" role="group" aria-label="Type">
+        <button data-t="all" aria-pressed="true" data-i="all">Toutes</button>
+        <button data-t="2" aria-pressed="false" data-i="t2">2 chambres</button>
+        <button data-t="3" aria-pressed="false" data-i="t3">3 chambres</button>
+      </div>
+    </div>
+    <div class="lang" role="group" aria-label="Langue">
+      <button data-l="fr" aria-pressed="true">FR</button>
+      <button data-l="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="planwrap">
+      <div class="stage" id="stage" aria-label="Plan de masse Kalaya Residence"></div>
+      <p class="planfoot" data-i="planfoot">Plan de masse d’artiste, hors échelle. L’emplacement exact et la disponibilité sont précisés lors du choix de votre villa.</p>
+    </div>
+
+    <aside class="panel">
+      <div class="card counts" id="counts">
+        <div class="available"><div class="n" id="cAvail">0</div><div class="l"><span class="dot available"></span><span data-i="s_available">Disponible</span></div></div>
+        <div class="reserved"><div class="n" id="cRes">0</div><div class="l"><span class="dot reserved"></span><span data-i="s_reserved">Réservé</span></div></div>
+        <div class="sold"><div class="n" id="cSold">0</div><div class="l"><span class="dot sold"></span><span data-i="s_sold">Vendu</span></div></div>
+      </div>
+
+      <div class="card detail" id="detail">
+        <div class="ph" data-i="pick">Sélectionnez une villa sur le plan pour voir son détail.</div>
+      </div>
+
+      <div class="card legend">
+        <div class="li"><span class="sw available"></span><span data-i="lg_a">Disponible à la vente</span></div>
+        <div class="li"><span class="sw reserved"></span><span data-i="lg_r">Réservé (pré-booking)</span></div>
+        <div class="li"><span class="sw sold"></span><span data-i="lg_s">Vendu</span></div>
+      </div>
+    </aside>
+  </div>
+
+  <section class="inv">
+    <h2 data-i="inv">Inventaire des villas</h2>
+    <div class="tablewrap">
+      <table>
+        <thead><tr>
+          <th data-i="h_lot">Villa</th>
+          <th data-i="h_type">Type</th>
+          <th class="right" data-i="h_terrain">Terrain</th>
+          <th class="right" data-i="h_bati">Surface intérieure</th>
+          <th data-i="h_status">Statut</th>
+          <th data-i="h_price">Prix</th>
+        </tr></thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="foot">
+    <div class="contact"><span data-i="contact">Contact ventes</span> · <b>+66 65 576 7871</b> · <span data-i="langs">Français · English · ไทย</span></div>
+    <button class="ghost" id="manageBtn" aria-pressed="false" data-i="manage">⚙︎ Mode gestion</button>
+  </div>
+
+  <div class="manage" id="manageBox">
+    <span class="hint" data-i="m_hint">Mode gestion — cliquez une villa puis modifiez son statut / prix. Entrez le mot de passe une fois : « Appliquer » enregistre alors en direct, visible par tous les visiteurs du site.</span>
+    <label data-i="m_lot">Villa sélectionnée :</label>
+    <select id="mStatus" disabled>
+      <option value="available">Disponible</option>
+      <option value="reserved">Réservé</option>
+      <option value="sold">Vendu</option>
+    </select>
+    <input id="mPrice" type="text" placeholder="Prix (ex. 7 700 000)" disabled style="width:190px">
+    <input id="mSecret" type="password" placeholder="Mot de passe / Password" style="width:170px">
+    <button class="btn" id="mApply" disabled data-i="m_apply">Appliquer</button>
+    <button class="btn alt" id="mExport" data-i="m_export">Exporter la config</button>
+    <button class="btn alt" id="mReset" data-i="m_reset">Réinitialiser</button>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* ---------- Données — Kalaya Residence, Mae Nam (brochure 21/12/2026) ----------
+   Numérotation = celle du plan masse (1 à 10). Villas 3 chambres : 1 à 6 et 9 ; villas 2 chambres : 7, 8 et 10.
+   poly = sommets de la parcelle en pixels du plan masse (896 × 1142). Le prix par défaut est le prix de départ du modèle ;
+   le statut et le prix réels viennent de Sanity (lotPlan « kalaya-residence ») et sont modifiables en Mode gestion.
+   lease = loyer mensuel du terrain de la parcelle (THB), +5 % tous les 3 ans. */
+const TYPES = {"2":{"bedrooms":2,"baths":3,"interior":102,"poolSize":"8 × 3","carport":"4 × 6","price":"from 7 700 000","priceEn":"from 7,700,000","file":"villa-2-chambres.html","plan":"/images/kalaya-residence/plan-2ch.jpg","nameFr":"Villa 2 chambres","nameEn":"2-bedroom villa"},"3":{"bedrooms":3,"baths":4,"interior":130,"poolSize":"10 × 3","carport":"6 × 6","price":"from 9 300 000","priceEn":"from 9,300,000","file":"villa-3-chambres.html","plan":"/images/kalaya-residence/plan-3ch.jpg","nameFr":"Villa 3 chambres","nameEn":"3-bedroom villa"}};
+const DEFAULTS = [{"id":"1","type":"3","terrain":540,"lease":10800,"status":"available","poly":[[638,8],[858,62],[722,297],[705,352],[615,360],[556,338]]},{"id":"2","type":"3","terrain":593,"lease":11860,"status":"available","poly":[[453,4],[638,8],[556,338],[358,300]]},{"id":"3","type":"3","terrain":571,"lease":11420,"status":"available","poly":[[172,5],[453,4],[358,300],[228,276]]},{"id":"4","type":"3","terrain":454,"lease":10040,"status":"available","poly":[[228,342],[525,410],[493,558],[198,492]]},{"id":"5","type":"3","terrain":439,"lease":9740,"status":"available","poly":[[198,492],[493,558],[447,708],[185,638]]},{"id":"6","type":"3","terrain":436,"lease":9680,"status":"available","poly":[[185,638],[447,708],[437,785],[264,843],[118,790]]},{"id":"7","type":"2","terrain":380,"lease":8560,"status":"available","poly":[[118,790],[264,843],[246,1007],[112,955],[25,892]]},{"id":"8","type":"2","terrain":334,"lease":7640,"status":"available","poly":[[266,843],[400,868],[445,900],[402,1068],[246,1007]]},{"id":"9","type":"3","terrain":435,"lease":9660,"status":"available","poly":[[445,902],[575,952],[668,966],[678,1135],[532,1110],[402,1068]]},{"id":"10","type":"2","terrain":389,"lease":8740,"status":"available","poly":[[512,677],[680,825],[668,966],[575,952],[448,903],[470,800]]}].map(d=>({...d, ...TYPES[d.type], terrain:d.terrain, price:TYPES[d.type].price, priceEn:TYPES[d.type].priceEn}));
+let lots = DEFAULTS.map(d=>({...d}));
+const PROGRAMME_SLUG = "kalaya-residence";
+const SANITY_READ_URL = "https://x3jcttot.apicdn.sanity.io/v2024-01-01/data/query/production?query=" +
+  encodeURIComponent('*[_type=="lotPlan" && programmeSlug=="' + PROGRAMME_SLUG + '"][0]{lots}');
+async function fetchLiveLots(){
+  try{
+    const r = await fetch(SANITY_READ_URL);
+    const j = await r.json();
+    const remote = (j.result && j.result.lots) || [];
+    if(remote.length){
+      lots = DEFAULTS.map(d=>{
+        const o = remote.find(x=>x.lotId===d.id);
+        if(!o) return {...d};
+        const price = o.price ? o.price : d.price;
+        const priceEn = o.price ? o.price : d.priceEn;
+        return {...d, status:o.status||d.status, price, priceEn};
+      });
+      refreshAll();
+    }
+  }catch(e){ console.warn("lotPlan fetch failed", e); }
+}
+
+/* ---------- i18n ---------- */
+const I18N={
+  fr:{loc:"Mae Nam · Koh Samui, Thaïlande",tagline:"10 villas avec piscine privée — plan de disponibilité",
+    f_lease:"À 400 m de la plage",f_pool:"Piscine privée pour chaque villa",f_price:"Dès 7 700 000 THB",
+    all:"Toutes",t2:"2 chambres",t3:"3 chambres",s_available:"Disponible",s_reserved:"Réservé",s_sold:"Vendu",
+    planfoot:"Plan de masse d’artiste, hors échelle. L’emplacement exact et la disponibilité sont précisés lors du choix de votre villa.",
+    pick:"Sélectionnez une villa sur le plan pour voir son détail.",lg_a:"Disponible à la vente",lg_r:"Réservé (pré-booking)",lg_s:"Vendu",
+    inv:"Inventaire des villas",h_lot:"Villa",h_type:"Type",h_terrain:"Terrain",h_bati:"Surface intérieure",h_status:"Statut",h_price:"Prix",
+    contact:"Contact ventes",langs:"Français · English · ไทย",manage:"⚙︎ Mode gestion",
+    m_hint:"Mode gestion — cliquez une villa puis modifiez son statut / prix. Entrez le mot de passe une fois : « Appliquer » enregistre alors en direct, visible par tous les visiteurs du site.",
+    m_lot:"Villa sélectionnée :",m_apply:"Appliquer",m_export:"Exporter la config",m_reset:"Réinitialiser",
+    onreq:"Prix sur demande",
+    d_type:"Typologie",d_terrain:"Surface du terrain",d_io:"Intérieur / terrasse et piscine",d_total:"Surface totale",d_parking:"Parking couvert",d_pool:"Piscine privée",
+    d_price:"Prix",d_ref:"Référence",d_lease:"Conditions",lease_val:"Précisé au contrat",cta:"Voir la fiche de ce modèle",
+    villa:"Villa",lot:"villa",bed:"chambres",bath:"salles de bain",plancap:"Plan de la villa (présentation, hors échelle)"},
+  en:{loc:"Mae Nam · Koh Samui, Thailand",tagline:"10 villas with private pool — availability plan",
+    f_lease:"400 m from the beach",f_pool:"Private pool for every villa",f_price:"From 7,700,000 THB",
+    all:"All",t2:"2 bedrooms",t3:"3 bedrooms",s_available:"Available",s_reserved:"Reserved",s_sold:"Sold",
+    planfoot:"Artist’s masterplan, not to scale. The exact position and availability are confirmed when you select your villa.",
+    pick:"Select a villa on the plan to see its details.",lg_a:"Available for sale",lg_r:"Reserved (pre-booking)",lg_s:"Sold",
+    inv:"Villa inventory",h_lot:"Villa",h_type:"Type",h_terrain:"Plot area",h_bati:"Interior area",h_status:"Status",h_price:"Price",
+    contact:"Sales contact",langs:"Français · English · ไทย",manage:"⚙︎ Manage mode",
+    m_hint:"Manage mode — click a villa then change its status / price. Enter the password once: \u201cApply\u201d then saves live, visible to every visitor to the site.",
+    m_lot:"Selected villa:",m_apply:"Apply",m_export:"Export config",m_reset:"Reset",
+    onreq:"Price on request",
+    d_type:"Type",d_terrain:"Plot area",d_io:"Interior / terrace and pool",d_total:"Total area",d_parking:"Covered parking",d_pool:"Private pool",
+    d_price:"Price",d_ref:"Reference",d_lease:"Terms",lease_val:"Set out in the contract",cta:"View this model's page",
+    villa:"Villa",lot:"villa",bed:"bedrooms",bath:"bathrooms",plancap:"Villa floor plan (presentation, not to scale)"}
+};
+const qs = new URLSearchParams(location.search);
+let lang = (qs.get("lang")==="en") ? "en" : "fr";
+const STL={available:"s_available",reserved:"s_reserved",sold:"s_sold"};
+function t(k){return I18N[lang][k]||k}
+
+/* ---------- Plan ---------- */
+const stage=document.getElementById("stage");
+let selected=null, statusFilter="all", typeFilter="all";
+const NS="http://www.w3.org/2000/svg";
+function centroid(p){let x=0,y=0;p.forEach(q=>{x+=q[0];y+=q[1]});return [x/p.length,y/p.length];}
+
+function buildPlan(){
+  stage.innerHTML="";
+  const svg=document.createElementNS(NS,"svg"); svg.setAttribute("viewBox","0 0 896 1142"); svg.setAttribute("preserveAspectRatio","none");
+  svg.innerHTML='<defs><pattern id="hatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(135)"><rect width="14" height="14" fill="rgba(156,90,60,.30)"/><rect width="5" height="14" fill="rgba(174,84,61,.32)"/></pattern></defs>';
+  lots.forEach(l=>{
+    const pg=document.createElementNS(NS,"polygon");
+    pg.setAttribute("points",l.poly.map(p=>p.join(",")).join(" "));
+    pg.setAttribute("class","zone "+l.status); pg.dataset.id=l.id;
+    pg.addEventListener("click",()=>select(l.id));
+    svg.appendChild(pg);
+  });
+  stage.appendChild(svg);
+  lots.forEach(l=>{
+    const c=centroid(l.poly);
+    const b=document.createElement("button");
+    b.className="chipbtn "+l.status; b.dataset.id=l.id;
+    b.style.left=(c[0]/896*100)+"%"; b.style.top=(c[1]/1142*100)+"%";
+    b.setAttribute("aria-label", t("villa")+" "+l.id+" — "+l.bedrooms+" "+t("bed")+" — "+t(STL[l.status]));
+    b.innerHTML='<span>'+l.id+'</span><span class="bd">'+l.bedrooms+' '+(lang==="fr"?"ch.":"bd")+'</span>';
+    b.addEventListener("click",()=>select(l.id));
+    stage.appendChild(b);
+  });
+}
+
+/* ---------- Sélection & détail ---------- */
+function select(id){
+  selected=id; applyFilters(); renderDetail(); syncManage();
+  const row=document.querySelector('tbody tr[data-id="'+id+'"]');
+  document.querySelectorAll("tbody tr").forEach(r=>r.classList.remove("sel"));
+  if(row){row.classList.add("sel");}
+}
+/* Prix saisi à la main (mode gestion) : « From 4,100,000 THB », « Dès 4 100 000 », « 4.1M » → même rendu FR / EN. */
+function localizePrice(raw){
+  var s=String(raw==null?'':raw).trim(); if(!s) return s;
+  if(/^(price on request|prix sur demande|sur demande|on request)$/i.test(s)) return t('onreq');
+  var m=s.match(/^(from|dès|des|à partir de|a partir de|starting at|starting from)?\s*(?:฿)?\s*(\d[\d\s.,\u00a0\u202f']*?)\s*(m|million|millions|k)?\s*(?:thb|baht|bath|฿)?\s*$/i);
+  if(!m) return s;
+  var num=m[2].replace(/[\s\u00a0\u202f']/g,''), mult=(m[3]||'').toLowerCase(), v;
+  if(mult==='k') v=parseFloat(num.replace(',','.'))*1e3;
+  else if(mult) v=parseFloat(num.replace(',','.'))*1e6;
+  else if(/^\d{1,3}([.,]\d{3})+$/.test(num)) v=parseFloat(num.replace(/[.,]/g,''));
+  else { v=parseFloat(num.replace(',','.')); if(v<1000) v*=1e6; }
+  if(!isFinite(v)) return s;
+  var n=Math.round(v).toLocaleString(lang==='fr'?'fr-FR':'en-US').replace(/[\u202f\u00a0]/g,' ');
+  return (m[1]?(lang==='fr'?'À partir de ':'From '):'')+n+' THB';
+}
+function priceFor(l){
+  if(l.price===""||l.price===null) return t("onreq");
+  return localizePrice(lang==="fr"?l.price:l.priceEn);
+}
+function renderDetail(){
+  const d=document.getElementById("detail");
+  const l=lots.find(x=>x.id===selected);
+  if(!l){d.innerHTML='<div class="ph">'+t("pick")+'</div>';return;}
+  const fr=lang==="fr";
+  const href=(fr?"/kalaya-residence/":"/en/kalaya-residence/")+l.file;
+  const sep=" × ";
+  const grp=function(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,fr?" ":",");};
+  d.innerHTML=
+    '<h3><span class="disp">'+t("villa")+' '+l.id+'</span><span class="badge '+l.status+'">'+t(STL[l.status])+'</span></h3>'+
+    '<div class="subname">'+(fr?l.nameFr:l.nameEn)+' · '+l.baths+' '+t("bath")+'</div>'+
+    '<div class="rows">'+
+      '<div class="row"><span class="k">'+t("d_terrain")+'</span><span class="v">'+l.terrain+' m²</span></div>'+
+      '<div class="row"><span class="k">'+(fr?"Surface intérieure":"Interior area")+'</span><span class="v">'+l.interior+' m²</span></div>'+
+      '<div class="row"><span class="k">'+t("d_pool")+'</span><span class="v">'+l.poolSize.replace(" × ",sep)+' m</span></div>'+
+      '<div class="row"><span class="k">'+t("d_parking")+'</span><span class="v">Carport '+l.carport+' m</span></div>'+
+      '<div class="row"><span class="k">'+(fr?"Loyer du terrain":"Land lease")+'</span><span class="v">'+(fr?"฿"+grp(l.lease)+" / mois":"฿"+grp(l.lease)+" / month")+'</span></div>'+
+      '<div class="row"><span class="k">'+t("d_price")+'</span><span class="v">'+priceFor(l)+'</span></div>'+
+      '<div class="row"><span class="k">'+t("d_ref")+'</span><span class="v">KR-'+l.id+'</span></div>'+
+    '</div>'+
+    '<a class="thumb" href="'+href+'" target="_top"><img loading="lazy" src="'+l.plan+'" alt="'+t("plancap")+'"></a>'+
+    '<div class="thumbcap">'+t("plancap")+'</div>'+
+    '<a class="cta-link" href="'+href+'" target="_top">'+t("cta")+' →</a>';
+}
+
+/* ---------- Filtres ---------- */
+function visible(l){
+  return (statusFilter==="all"||l.status===statusFilter) && (typeFilter==="all"||String(l.type)===typeFilter);
+}
+function applyFilters(){
+  document.querySelectorAll(".zone,.chipbtn").forEach(n=>{
+    const l=lots.find(x=>x.id===n.dataset.id);
+    n.classList.toggle("dim", !visible(l));
+    n.classList.toggle("sel", l.id===selected);
+  });
+  document.querySelectorAll("tbody tr").forEach(r=>{
+    const l=lots.find(x=>x.id===r.dataset.id);
+    r.style.display = visible(l)?"":"none";
+  });
+}
+
+/* ---------- Compteurs & tableau ---------- */
+function renderCounts(){
+  const c={available:0,reserved:0,sold:0}; lots.forEach(l=>c[l.status]++);
+  cAvail.textContent=c.available; cRes.textContent=c.reserved; cSold.textContent=c.sold;
+}
+function renderTable(){
+  const tb=document.getElementById("tbody"); tb.innerHTML="";
+  [...lots].sort((a,b)=>a.id-b.id).forEach(l=>{
+    const tr=document.createElement("tr"); tr.dataset.id=l.id;
+    tr.innerHTML=
+      '<td><span class="num">'+l.id+'</span></td>'+
+      '<td>'+l.bedrooms+' '+t("bed")+'</td>'+
+      '<td class="right">≈ '+l.terrain+' m²</td>'+
+      '<td class="right">'+l.interior+' m²</td>'+
+      '<td><span class="pill"><span class="dot '+l.status+'"></span>'+t(STL[l.status])+'</span></td>'+
+      '<td>'+priceFor(l)+'</td>';
+    tr.addEventListener("click",()=>select(l.id));
+    tb.appendChild(tr);
+  });
+  applyFilters();
+  if(selected){const r=document.querySelector('tbody tr[data-id="'+selected+'"]');if(r)r.classList.add("sel");}
+}
+function refreshAll(){ buildPlan(); renderTable(); renderCounts(); renderDetail(); applyFilters(); syncManage(); }
+
+/* ---------- i18n ---------- */
+function applyLang(){
+  document.querySelectorAll("[data-i]").forEach(el=>{ const k=el.dataset.i; if(I18N[lang][k]!==undefined) el.textContent=I18N[lang][k]; });
+  document.documentElement.lang=lang;
+  document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed", b.dataset.l===lang ? "true" : "false"));
+  document.getElementById("stage").setAttribute("aria-label", lang==="fr"?"Plan de masse Kalaya Residence":"Kalaya Residence masterplan");
+  refreshAll();
+}
+
+/* ---------- Câblage ---------- */
+document.querySelectorAll("#fStatus button").forEach(b=>b.addEventListener("click",()=>{
+  document.querySelectorAll("#fStatus button").forEach(x=>x.setAttribute("aria-pressed","false"));
+  b.setAttribute("aria-pressed","true"); statusFilter=b.dataset.f; applyFilters();
+}));
+document.querySelectorAll("#fType button").forEach(b=>b.addEventListener("click",()=>{
+  document.querySelectorAll("#fType button").forEach(x=>x.setAttribute("aria-pressed","false"));
+  b.setAttribute("aria-pressed","true"); typeFilter=b.dataset.t; applyFilters();
+}));
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>{
+  lang=b.dataset.l; applyLang();
+}));
+
+/* ---------- Mode gestion ---------- */
+const manageBtn=document.getElementById("manageBtn");
+manageBtn.addEventListener("click",()=>{
+  const on=document.body.classList.toggle("managing");
+  manageBtn.setAttribute("aria-pressed",on?"true":"false");
+});
+const mStatus=document.getElementById("mStatus"), mPrice=document.getElementById("mPrice"), mApply=document.getElementById("mApply");
+function syncManage(){
+  const l=lots.find(x=>x.id===selected);
+  const has=!!l; mStatus.disabled=!has; mPrice.disabled=!has; mApply.disabled=!has;
+  if(l){mStatus.value=l.status; mPrice.value=l.price||"";}
+}
+const mSecret=document.getElementById("mSecret");
+function getSecret(){
+  let s=mSecret.value.trim();
+  if(!s){ try{ s=sessionStorage.getItem("lots_secret")||""; }catch(e){} if(s) mSecret.value=s; }
+  return s;
+}
+mApply.addEventListener("click",async()=>{
+  const l=lots.find(x=>x.id===selected); if(!l)return;
+  l.status=mStatus.value; l.price=mPrice.value.trim(); l.priceEn=l.price;
+  refreshAll(); select(l.id);
+  const secret=getSecret();
+  if(!secret){ toast(lang==="fr"?"Mot de passe requis pour sauvegarder":"Password required to save"); return; }
+  mApply.disabled=true;
+  try{
+    const res=await fetch("/api/lots",{method:"POST",headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({programmeSlug:PROGRAMME_SLUG,secret:secret,lots:lots.map(x=>({lotId:x.id,status:x.status,price:x.price||""}))})});
+    const j=await res.json().catch(()=>({}));
+    if(res.ok&&j.ok){ try{sessionStorage.setItem("lots_secret",secret);}catch(e){} toast(lang==="fr"?"Villa "+l.id+" enregistrée — visible par tous":"Villa "+l.id+" saved — visible to everyone"); }
+    else if(res.status===401){ toast(lang==="fr"?"Mot de passe incorrect":"Wrong password"); try{sessionStorage.removeItem("lots_secret");}catch(e){} }
+    else { toast(lang==="fr"?"Échec de l'enregistrement":"Save failed"); }
+  }catch(e){ toast(lang==="fr"?"Échec de l'enregistrement (réseau)":"Save failed (network)"); }
+  mApply.disabled=false; syncManage();
+});
+document.getElementById("mExport").addEventListener("click",async()=>{
+  const data=JSON.stringify(lots.map(l=>({id:l.id,status:l.status,price:l.price||""})),null,2);
+  try{await navigator.clipboard.writeText(data); toast(lang==="fr"?"Configuration copiée ✓":"Config copied ✓");}
+  catch(e){ toast(data.slice(0,60)+"…"); console.log(data); }
+});
+document.getElementById("mReset").addEventListener("click",async()=>{
+  lots=DEFAULTS.map(d=>({...d}));
+  refreshAll();
+  await fetchLiveLots();
+  toast(lang==="fr"?"Rechargé depuis le serveur":"Reloaded from server");
+});
+function toast(msg){const t=document.getElementById("toast");t.textContent=msg;t.classList.add("show");
+  clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("show"),1900);}
+
+/* ---------- Init ---------- */
+const tq=qs.get("type");
+if(tq==="2"||tq==="3"){typeFilter=tq;document.querySelectorAll("#fType button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.t===tq?"true":"false"));}
+applyLang();
+const preselect = qs.get("select");
+if(preselect && lots.find(l=>l.id===preselect)){ select(preselect); }
+fetchLiveLots().then(()=>{
+  if(preselect && lots.find(l=>l.id===preselect)){ select(preselect); }
+});
+</script>
+
+</body></html>

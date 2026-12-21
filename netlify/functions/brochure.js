@@ -45,6 +45,7 @@ const PROGRAMME_LABELS = {
   'villa-aurora': 'Villa Aurora Signature — Plai Laem',
   'luxury-dream-house-sea-view': 'Luxury Dream House Sea View — Bo Phut',
   'hidden-jungle': 'Hidden Jungle — Mae Nam',
+  'kalaya-residence': 'Kalaya Residence — Mae Nam',
   'baan-lyla': 'Baan Lyla — Mae Nam',
   'autre': 'Je ne sais pas encore'
 };
@@ -59,7 +60,8 @@ const BROCHURE_FILES = {
   'villa-lilouana': 'villa-lilouana-en.pdf',
   'ocean-180': 'ocean-180-en.pdf',
   'baan-lyla': 'baan-lyla-%L%.pdf',
-  'hidden-jungle': 'hidden-jungle-%L%.pdf'
+  'hidden-jungle': 'hidden-jungle-%L%.pdf',
+  'kalaya-residence': 'kalaya-residence-%L%.pdf'
 };
 
 // URL de brochure à mettre dans l'e-mail : celle envoyée par le navigateur si elle pointe bien

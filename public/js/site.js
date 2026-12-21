@@ -333,7 +333,8 @@
     'villa-lilouana':'brochures/villa-lilouana-en.pdf',
     'ocean-180':'brochures/ocean-180-en.pdf',
     'baan-lyla':'brochures/baan-lyla-%L%.pdf',
-    'hidden-jungle':'brochures/hidden-jungle-%L%.pdf'
+    'hidden-jungle':'brochures/hidden-jungle-%L%.pdf',
+    'kalaya-residence':'brochures/kalaya-residence-%L%.pdf'
   };
   // Document Sanity (programme ou villa clé en main) qui porte les champs brochureFr/brochureEn
   // pour la valeur "programme" du formulaire de contact — même correspondance pour l'URL et

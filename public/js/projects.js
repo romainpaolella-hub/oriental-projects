@@ -50,14 +50,14 @@ window.HERO = [
     cta: 'Découvrir le programme'
   },
   {
-    type: 'video',
-    src: '/videos/terra-mare-hero.mp4',
-    poster: '/videos/poster-terra.jpg',
-    w: 1344, h: 768,
-    kicker: 'Programme neuf · Bophut',
-    title: 'Terra Mare',
-    sub: "12 villas contemporaines avec piscine privée, au cœur de l'île.",
-    href: 'terra-mare/index.html',
+    type: 'image',
+    img: '/images/kalaya-residence/villa-ext-1.jpg',
+    w: 1505, h: 847,
+    kicker: 'Programme neuf · Mae Nam',
+    badge: 'Sur plan',
+    title: 'Kalaya Residence',
+    sub: '10 villas avec piscine privée, à 400 m de la plage et de Lomprayah. Dès ฿7,7 M.',
+    href: 'kalaya-residence/index.html',
     cta: 'Découvrir le programme'
   },
   {
@@ -108,15 +108,15 @@ window.PROJECTS = [
     href: 'eden-tropical/index.html'
   },
   {
-    name: 'Terra Mare',
-    zone: 'Bophut, Koh Samui',
-    img: '/images/terra-mare/ext-dusk.jpg',
-    w: 1672, h: 941,
+    name: 'Kalaya Residence',
+    zone: 'Mae Nam, Koh Samui',
+    img: '/images/kalaya-residence/villa-ext-1.jpg',
+    w: 1505, h: 847,
     status: 'plan',
     statusLabel: 'Sur plan',
-    pitch: "12 villas contemporaines de 2 et 3 chambres, chacune dotée de sa piscine privée, au cœur de Bophut, l'un des quartiers les plus emblématiques de Koh Samui.",
-    facts: ['12 villas', '2 typologies', 'dès ฿7,7 M', 'Leasehold'],
-    href: 'terra-mare/index.html'
+    pitch: "10 villas privées de 2 et 3 chambres, chacune avec sa piscine privée, à 400 m de la plage et de l'embarcadère de Lomprayah, à Mae Nam.",
+    facts: ['10 villas', '2 typologies', 'dès ฿7,7 M', 'Leasehold'],
+    href: 'kalaya-residence/index.html'
   },
   {
     name: 'Baan Lyla',
