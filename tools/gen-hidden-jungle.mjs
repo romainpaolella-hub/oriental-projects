@@ -23,10 +23,10 @@ const SITE = 'https://kohsamuiestate.com';
 
 /* ------------------------------------------------------------------ DONNÉES (brochure) */
 const MODELS = {
-  essential: { name: 'Jungle Essential', short: 'ESS', file: 'villa-essential', beds: 2, baths: 2, from: 4890000, interior: 85, total: 187, plot: '316–371', terrace: 45, pool: '8 × 3', sala: '5 × 3', leasing: 5300, lots: [14, 15, 16, 17], layout: 'layout-essential.jpg', hero: 'villa-ext-2.jpg' },
-  signature: { name: 'Jungle Signature', short: 'SIG', file: 'villa-signature', beds: 2, baths: 2, from: 5390000, interior: 85, total: 199, plot: '465–472', terrace: 51, pool: '10 × 3', sala: '7 × 3', leasing: 6200, lots: [11, 12, 13], layout: 'layout-signature.jpg', hero: 'villa-ext-1.jpg' },
-  family: { name: 'Jungle Family', short: 'FAM', file: 'villa-family', beds: 3, baths: 2, from: 5490000, interior: 100, total: 204, plot: '406–422', terrace: 47, pool: '8 × 3', sala: '5 × 3', leasing: 6300, lots: [1, 2, 3, 4], layout: 'layout-family.jpg', hero: 'family-ext.jpg' },
-  prestige: { name: 'Jungle Prestige', short: 'PRE', file: 'villa-prestige', beds: 3, baths: 3, from: 6990000, interior: 129, total: 250, plot: '567–604', terrace: 58, pool: '10 × 3', sala: '7 × 3', leasing: 7000, lots: [5, 6, 7, 8, 9, 10], layout: 'layout-prestige.jpg', hero: 'prestige-table.jpg' },
+  essential: { name: 'Jungle Essential', short: 'ESS', file: 'villa-essential', beds: 2, baths: 2, from: 4890000, interior: 85, total: 187, plot: '316–371', terrace: 45, pool: '8 × 3', sala: '5 × 3', leasing: 5300, lots: [14, 15, 16, 17], layout: 'layout-essential-v2.jpg', hero: 'villa-ext-2.jpg' },
+  signature: { name: 'Jungle Signature', short: 'SIG', file: 'villa-signature', beds: 2, baths: 2, from: 5390000, interior: 85, total: 199, plot: '465–472', terrace: 51, pool: '10 × 3', sala: '7 × 3', leasing: 6200, lots: [11, 12, 13], layout: 'layout-signature-v2.jpg', hero: 'villa-ext-1.jpg' },
+  family: { name: 'Jungle Family', short: 'FAM', file: 'villa-family', beds: 3, baths: 2, from: 5490000, interior: 100, total: 204, plot: '406–422', terrace: 47, pool: '8 × 3', sala: '5 × 3', leasing: 6300, lots: [1, 2, 3, 4], layout: 'layout-family-v2.jpg', hero: 'family-ext.jpg' },
+  prestige: { name: 'Jungle Prestige', short: 'PRE', file: 'villa-prestige', beds: 3, baths: 3, from: 6990000, interior: 129, total: 250, plot: '567–604', terrace: 58, pool: '10 × 3', sala: '7 × 3', leasing: 7000, lots: [5, 6, 7, 8, 9, 10], layout: 'layout-prestige-v2.jpg', hero: 'prestige-table.jpg' },
 };
 const ORDER = ['essential', 'signature', 'family', 'prestige'];
 const PLOTS = { 1: 422, 2: 407, 3: 411, 4: 406, 5: 579, 6: 578, 7: 575, 8: 567, 9: 604, 10: 588, 11: 465, 12: 471, 13: 472, 14: 371, 15: 325, 16: 316, 17: 352 };
